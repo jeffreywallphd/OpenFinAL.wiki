@@ -1,4 +1,4 @@
-# Installation
+# Installation Instructions
 To begin contributing to the repository follow the instructions below. If you are familiar with software development, please follow the quick install instructions. If you are new to software development, a more detailed set of instructions can be found after the quick install instructions.
 
 ## Quick Install Instructions
