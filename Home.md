@@ -3,5 +3,10 @@ Open FinAL is an AI-empowered open source financial adaptive learning tool desig
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+## Installation Instructions for Contributors
+To begin contributing to the Open FinAL software, follow the instructions in this Wiki page: [Installation Instructions](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Open FinAL Product Roadmap
-To ensure strategic focus in the development of Open FinAL, we have developed a strategic roadmap. The roadmap outlines important capabilities to be built into the software over the next 5 years. To view the current roadmap, please visit: https://github.com/users/jeffreywallphd/projects/9
+To ensure strategic focus in the development of Open FinAL, we have developed a strategic roadmap. The roadmap outlines important capabilities to be built into the software over the next 5 years. To view the current roadmap, please visit: [Open FinAL Roadmap](https://github.com/users/jeffreywallphd/projects/9)
