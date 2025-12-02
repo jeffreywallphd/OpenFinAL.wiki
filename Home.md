@@ -16,6 +16,8 @@ As you use git and GitHub to manage your contributions, follow the guidelines ou
 ## Open FinAL Product Roadmap
 To ensure strategic focus in the development of Open FinAL, we have developed a strategic roadmap. The roadmap outlines important capabilities to be built into the software over the next 5 years. To view the current roadmap, please visit: [Open FinAL Roadmap](https://github.com/users/jeffreywallphd/projects/9)
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Disclaimers
 
 ### No Warranty
@@ -27,8 +29,12 @@ The authors and copyright holders of this software disclaim all liability for an
 ### General Use Disclaimer
 The authors of this software are not financial experts. This software should not be used to replace the expert advice of financial professionals. The information and functionality of this software is for research and educational purposes. Consult a licensed professional for investing advice.
 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## Future Feature Ideas
-To contribute feature ideas or to see other's ideas for features, please see the [Issues](https://github.com/jeffreywallphd/AutoProphet/issues) section of this repository. Your ideas are welcome. Please tag your feature ideas as "enhancements" so they are easy to find. 
+To contribute feature ideas or to see other's ideas for features, please see the [Issues](https://github.com/jeffreywallphd/OpenFinAL/issues) section of this repository. Your ideas are welcome. Please tag your feature ideas as "enhancements" so they are easy to find. 
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Acknowledgments
 All gratitude to the Michigan Tech students who worked on this project to develop IT and FinTech knowledge and skills through their coursework and share their contributions.
