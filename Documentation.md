@@ -7,9 +7,10 @@ The following pages outline the architecture of Open FinAL:
 # Feature Technical Documentation
 The following Wiki pages outline features of Open FinAL:
 1. Frontend Documentation (i.e., View features)
-    a. test 
+   * [Dark Mode Feature](https://github.com/jeffreywallphd/OpenFinAL/tree/main/documentation/code_related/frontend/darkmode)
+   * Reacharts for Data Visualization (TODO: Create) 
 2. Backend Documentation (i.e., Interactor, Gateway, and Entity features)
-    a. test 
+   * AI Model Documentation
 
 # Product Management Documentation
 The following Wiki pages outline management support for the Open FinAL project:
