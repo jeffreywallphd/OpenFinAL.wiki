@@ -1,7 +1,15 @@
 This Wiki page provides an overview of the different forms of documentation that exist for the Open FinAL project. 
 
+# Architectural Documentation
+The following pages outline the architecture of Open FinAL:
+* Monolithic Core - The Clean Architecture (TODO: Create)
+
 # Feature Technical Documentation
-The following Wiki pages outline the core features of Open FinAL:
+The following Wiki pages outline features of Open FinAL:
+1. Frontend Documentation (i.e., View features)
+    a. test 
+2. Backend Documentation (i.e., Interactor, Gateway, and Entity features)
+    a. test 
 
 # Product Management Documentation
 The following Wiki pages outline management support for the Open FinAL project:
