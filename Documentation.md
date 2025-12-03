@@ -4,7 +4,7 @@ This Wiki page provides an overview of the different forms of documentation that
 The following pages outline the architecture of Open FinAL:
 * Monolithic Core - The Clean Architecture (TODO: Create)
 
-![Clean Architecture](https://github.com/user-attachments/assets/901e1d42-a668-468f-91a2-64a06250dfaa)
+![CleanArchitecture](https://github.com/user-attachments/assets/385fdd31-9b95-46d6-a8a1-d7501dfa99d2)
 
 # Feature Technical Documentation
 The following pages outline core and peripheral features of Open FinAL:
