@@ -1,8 +1,7 @@
 This Wiki page provides an overview of the different forms of documentation that exist for the Open FinAL project. 
 
 # Architectural Documentation
-The following pages outline the architecture of Open FinAL:
-* Monolithic Core - The Clean Architecture (TODO: Create)
+The core of the software follows the Clean Architecture designed by Robert C. Martin. The Clean Architecture is a variant of the Onion Architecture, in which dependencies between software layers point inward as depicted in the layered circle in the figure below. The inner Entity layer represents the core entities and associated business rules that govern the entities. The Entity layer has no other dependencies. The Interactor layer contains application-specific business rules and depends on entities to complete the logic. The Technology Adapter layer represents interfaces and adapters that allow for highly adaptable software. The Technology Implementation layer represents actual frameworks (e.g., React) and drivers (e.g., MySQL database driver) that allow interactors and entities concrete implementation through the adapters. 
 
 ![CleanArchitecture](https://github.com/user-attachments/assets/385fdd31-9b95-46d6-a8a1-d7501dfa99d2)
 
