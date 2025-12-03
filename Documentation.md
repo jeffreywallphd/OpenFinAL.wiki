@@ -28,6 +28,17 @@ The Gateway architecture relies on the adapter pattern to connect Interactors to
 ### Creating a New Gateway
 If you needed to create a new Interactor, chances are, you will need to create a Gateway as well. You should not put specific data access implementation logic into Interactors. That logic belongs in a Gateway file. The data gateways contain logic to create, read, update, and delete data from different sources. To create a consistent feel across all gateways, the gateways implement one of the variants of the [IDataGateway](https://github.com/jeffreywallphd/OpenFinAL/blob/main/open-fin-al/src/Gateway/Data/IDataGateway.ts) interface. For example, if the API requires the use of an API key, you would implement the IKeyedDataGateway.ts in your new gateway file. Not every gateway needs a concrete implementation of all of the methods (i.e., create, read, update, and delete). Some gateways are read only, so only the create method is required.        
 
+## Complementary Systems Architecture
+In addition to the core architecture of Electron, React, and the Clean Architecture; the software utilizes certain technology supports to make the system easier to manage. The software utilizes [webpack](https://webpack.js.org/) to manage the packaging of the HTML, CSS, Javascript/Typescript, and other system files. The webpack files, such as [webpack.main.config.js](https://github.com/jeffreywallphd/OpenFinAL/blob/main/open-fin-al/webpack.main.config.js) and [webpack.renderer.config.js](https://github.com/jeffreywallphd/OpenFinAL/blob/main/open-fin-al/webpack.renderer.config.js) contain the logic for how the different system files should be packaged. 
+
+The system also uses nodeJS, which requires configuration of the different nodeJS modules in the [package.json](https://github.com/jeffreywallphd/OpenFinAL/blob/main/open-fin-al/package.json) file. If you need to add a new nodeJS package to the system, you will need to add it to the package.json file.
+
+### Changing Webpack and nodeJS Configuration Files
+The complementary systems architecture files, namely the webpack and package.json files, should not be altered without permission from the repository owner. These configuration files can be complicated for individuals with little experience to update correctly. Bad configurations in these files can cause the entire system to fail.
+
+### Adding New Programming Languages Besides nodeJS
+The core logic of the monolithic desktop application relies on nodeJS. No other programming language should be added to the software architecture without permission of the repository owner. There are few features that can't be built in nodeJS for the core, free parts of the system. Opportunities will exist to add other cloud-based features to the software using other programming languages. However, these paid, cloud features are not apart of the initial roadmap for the product. The software is eing developed primarily as a free, open-source tool to democratize access to financial investing knowledge and skills. Find nodeJS packages to implement your ideas rather than creating complexity to the architecture with additional programming languages. 
+
 # Feature Technical Documentation
 The following pages outline core and peripheral features of Open FinAL:
 1. Core Feature Documentation
