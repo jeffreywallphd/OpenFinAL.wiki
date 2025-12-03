@@ -1,0 +1,49 @@
+This Wiki page is designed to help students in universities start team-based course projects. 
+
+# Review the Product Vision and Roadmap
+To start, review the product vision and [roadmap](https://github.com/users/jeffreywallphd/projects/9). You should pay attention to the features that are planned for the year when you are working on the project. These prioritized milestones are what you will work on during the semester.
+
+# Develop a Project Charter
+After reviewing the roadmap, work to create a project charter. The project charter will include sections and information, such as:
+1. Basic Information:
+   * Project Name
+   * Start Date and End Date
+   * Product Manager - you will need to select someone for this role
+   * Release Train Engineer - you will need to select someone for this role
+   * Systems Architect - you will need to select someone for this role
+
+2. Purpose and Objectives:
+   * Describe the core business problem(s) or opportunity(ies) your project will tackle based on the prioritized milestones in the roadmap
+   * What value will your work provide to users or other key stakeholders?
+   * How does the work align with the strategic vision for the product?
+   * Objectives: what core outcomes do you expect to meet this semester? 
+   * How will you know you have successfully achieved the desired outcomes (i.e., metrics/key performance indicators)? What are you core success metrics?
+
+3. Key Stakeholders:
+   * List key stakeholders who will be affected by the work you will complete this semester
+   * You can consider organizing the stakeholders using frameworks like RACI (Responsible, Accountable, Consulted, and Informed)
+
+3. Scope of Work:
+   * Given the priorities in the product roadmap and the number of available teams, what features and tasks are in-scope?
+   * What boundaries and practices will help you avoid out-of-scope features and tasks?
+   * What percent of time is allocated to managing technical debt (i.e., bugs, code refactoring, architectural improvements, etc.)? How will you decide which technical debt management tasks you will complete?
+
+4. Roles and Responsibilities:
+   * What teams will exist?
+   * How will the prioritized work be spread across the teams?
+   * What roles will exist on the teams (e.g., Scrum Master, Product Owner, Technical Lead, Members)?
+   * You will need to do a talent assessment to determine what skills are needed and who has those skills. Who needs to be on each team?
+   * How will cross-team communication and work occur (e.g., reporting structures, communities of practice, etc.)?
+
+5. Expectations and Governance:
+   * What core values, norms, and expectations do you hold?
+   * How will you escalate issues with team members?
+   * How will you escalate technical or management issues that your team is struggling with?
+   * How will cross-team decisions be made (e.g., communities of practice, product manager, etc.)?
+   * What types of decisions require approval from the Product Manager, Release Train Engineering, and/or Systems Architect?
+   * What types of decisions should include the professor?
+   * How will you manage the GitHub repository and the contributions submitted (e.g., gitflow vs. trunk-based vs. hybrid approach)?
+
+6. Risks and Constraints
+   * Given the in-scope tasks you will complete this semester, what core risks exist within these tasks? Are there potential privacy or compliance concerns you must account for?
+   * What personnel, technical, budget, time or other constraints might limit what you are capable of accomplishing? How can you manage some of these constraints?
