@@ -1,9 +1,9 @@
 This Wiki page is designed to help students in universities start team-based course projects. 
 
-# Review the Product Vision and Roadmap
+# 1. Review the Product Vision and Roadmap
 To start, review the product vision and [roadmap](https://github.com/users/jeffreywallphd/projects/9). You should pay attention to the features that are planned for the year when you are working on the project. These prioritized milestones are what you will work on during the semester.
 
-# Develop a Project Charter
+# 2. Develop a Project Charter
 After reviewing the roadmap, work to create a project charter. The project charter will include sections and information, such as:
 1. Basic Information:
    * Project Name
