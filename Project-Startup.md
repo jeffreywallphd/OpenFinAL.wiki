@@ -7,7 +7,7 @@ To start, review the product vision and the [product roadmap](https://github.com
 After understanding the vision of Open FinAL, take a moment to review the current [management approaches](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach) used within the Open FinAL ecosystem. These approaches are based on Agile management principles from the [Scrum framework](https://www.scrum.org/learning-series/what-is-scrum/) for teamwork and the scaled agile framework [(SAFe)](https://framework.scaledagile.com/#big-picture) for cross-team collaboration, along with other management frameworks. 
 
 # 3. Develop a Project Charter
-After reviewing the roadmap and management approach, work to create a project charter to contribute to the roadmap aligning your team management with Open FinAL's management approach. The project charter will include sections and information, such as:
+After reviewing the roadmap and management approach, work with others to create a project charter to contribute to the roadmap aligning your team management with Open FinAL's management approach. The project charter will include sections and information, such as:
 1. Basic Information:
    * Project Name
    * Start Date and End Date
