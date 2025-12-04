@@ -143,3 +143,34 @@ The System Architect defines the overall technical vision, architecture, and sys
 - Recommend innovative solutions to improve system performance and development velocity.
 - Drive technical excellence through mentoring, design workshops, and knowledge sharing.
 
+## Product Owner (team-level)
+
+### Position Summary
+The Scrum Product Owner is responsible for maximizing the value delivered by the development team. This role defines and prioritizes the product backlog, represents customer and stakeholder needs, and ensures the team builds the right features to achieve business outcomes. The Product Owner collaborates closely with the Scrum Master, development team, and stakeholders to refine requirements, clarify priorities, and validate delivered increments.
+
+### Key Responsibilities
+
+#### Product Vision & Backlog Management
+- Maintain and communicate a clear product vision and roadmap.
+- Own the product backlog, ensuring items are well-defined, prioritized, and ready for development.
+- Write user stories with clear acceptance criteria aligned to customer and business needs.
+
+#### Stakeholder Collaboration
+- Act as the voice of the customer, gathering and representing stakeholder input.
+- Align stakeholders around priorities, trade-offs, and progress toward goals.
+- Ensure transparency around backlog status, release plans, and value delivery.
+
+#### Sprint Planning & Execution Support
+- Collaborate with the development team to refine backlog items and ensure readiness.
+- Participate in sprint planning, reviews, and retrospectives.
+- Make timely decisions to unblock development work and ensure smooth sprint execution.
+
+#### Value Delivery & Validation
+- Define acceptance criteria and validate completed work against requirements.
+- Ensure each increment provides value to users and supports business objectives.
+- Track product metrics and user feedback to guide future prioritization.
+
+#### Continuous Improvement
+- Analyze user behavior, market trends, and performance metrics to identify improvement opportunities.
+- Support experimentation, A/B testing, and feedback loops.
+- Drive iterative improvement of both the product and the development process.
