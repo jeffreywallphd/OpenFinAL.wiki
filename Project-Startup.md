@@ -51,5 +51,15 @@ After reviewing the roadmap and management approach, work to create a project ch
    * Given the in-scope tasks you will complete this semester, what core risks exist within these tasks? Are there potential privacy or compliance concerns you must account for?
    * What personnel, technical, budget, time or other constraints might limit what you are capable of accomplishing? How can you manage some of these constraints?
 
-# 3. Prepare your System to Work on the Software Product
+# 4. Prepare your System to Work on the Software Product
 If you will be contributing to development of features within the software, go through the [Installation guide](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation). Please note that this is for development of the software for software development and testing, not for software use. Upon completion of the instructions, you should have a working version of the codebase.
+
+# 5. Develop Project Tasks for Your First Team Planning Meeting
+Once leadership is in place and your teams are established, begin breaking down the roadmap epics your team was assigned. To do this, you will:
+1. Review the work required by the epic.
+2. Functionally decompose the work into tasks that you can assign to individuals or pairs on your team. Do the following for each task you identify during your planning meeting:
+   * Within the epic on GitHub, click the "Create sub-issue" dropdown and click the "Create sub-issue" option.
+   * In the window that pops up, click on the Task/Story template.
+   * Create a meaningful title for the task and fill out the sections of the template.
+   * Before saving the task, click the Label button and choose your team number from the list (ex. Team 1 or Team 3). 
+   * Click Create to save the task.     
