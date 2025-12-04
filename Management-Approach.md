@@ -35,4 +35,37 @@ Please be sure to read through the [Best Coding Practices](BestCodingPractices.m
 
 As you use git and GitHub to manage your contributions, follow the guidelines outlined in the [Git Practices](GitPractices.md) document. Remember to pull from main regularly to avoid code conflicts.
 
+# Definitions and Role Descriptions
+
+## Product Manager
+
+### Position Summary
+The Product Manager leads the vision, strategy, and execution of a product or platform. This role connects user needs, business objectives, and technical capabilities, ensuring the product delivers meaningful value. The PM works closely with engineering, design, research, and stakeholders to guide the product from concept to launch and continuous improvement.
+
+### Key Responsibilities
+
+#### Product Strategy & Vision
+- Define and communicate a clear product vision and roadmap.
+- Conduct market, competitor, and user research to identify opportunities.
+- Establish success metrics and align product goals with organizational priorities.
+
+#### Requirements & Planning
+- Translate user needs into epics, features, and user stories.
+- Prioritize the product backlog using data and stakeholder input.
+- Coordinate planning and estimation with engineering and design teams.
+
+#### Execution & Delivery
+- Support sprint planning, reviews, and retrospectives.
+- Ensure features meet acceptance criteria and product quality standards.
+- Monitor product performance and identify areas for improvement.
+
+#### User Insights & Validation
+- Gather voice-of-customer insights through interviews, surveys, and analytics.
+- Validate solutions through prototypes, usability testing, and experiments.
+- Advocate for the customer throughout the product lifecycle.
+
+#### Cross-Functional Collaboration
+- Facilitate communication across engineering, design, QA, marketing, and leadership.
+- Align stakeholders on goals, progress, and trade-offs.
+- Manage risks, dependencies, and timelines.
 
