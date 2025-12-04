@@ -6,7 +6,9 @@ The core of the software follows the Clean Architecture designed by Robert C. Ma
 Within this architecture, creating a new feature often requires the following work:
 * [Creating a New UI Page](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-ui-page) and/or [New UI Component](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-ui-component)
 * [Creating a New Interactor](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-interactor) file
-* [Creating a New Gateway](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-gateway) 
+* [Creating a New Gateway](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-gateway)
+
+If you are only adding a new data provider then you may only need to create a new Gateway file. 
 
 ![CleanArchitecture](https://github.com/user-attachments/assets/385fdd31-9b95-46d6-a8a1-d7501dfa99d2)
 
