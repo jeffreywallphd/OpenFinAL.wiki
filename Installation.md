@@ -1,4 +1,4 @@
-    ## **💻 OpenFinAL Software Installation Guide**
+## **💻 OpenFinAL Software Installation Guide**
 
 This guide is for anyone who wants to start using and contributing to the **OpenFinAL** software repository.
 
