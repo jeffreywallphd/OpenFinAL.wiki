@@ -5,8 +5,8 @@ Projects within the Open FinAL ecosystem rely on Agile management principles fro
 
 ## Team-Level Management with Scrum
 The Scrum framework provides a team-level management approach with specific roles and "rituals" (i.e., meetings). The core elements we adopt from the Scrum framework include:
-* Appointing a Product Owner for each team
-* Appointing a Scrum Master for each team
+* Appointing a [Product Owner](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#product-owner-team-level) for each team
+* Appointing a [Scrum Master](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#scrum-master-team-level) for each team
 * Appointing a Technical Lead for each team (useful for mentorship in classroom software projects)
 * Managing a Product Backlog and Sprint Backlog 
 * Holding Sprint Planning meetings bi-weekly (2-week sprints)
@@ -18,7 +18,7 @@ For a review of the basics of team management using Scrum, visit [Scrum.org](htt
 
 ## Classroom and Ecosystem Management with the Scaled Agile Framework (SAFe) 
 The SAFe framework provides a multi-team approach to Agile management. SAFe also consists of a series of specific roles, but with more governance elements. The core elements we adopt from SAFe include:
-* Appointing a Product Manager (PM) (one per class or for every 50-100 people) to work with Product Owners
+* Appointing a [Product Manager](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#product-manager-classecosystem-level) (PM) (one per class or for every 50-100 people) to work with Product Owners
 * Appointing a Release Train Engineer (RTE) to work with the Product Owner and Scrum Masters
 * Appointing a Systems Architecture (SA) to work with the PM, RTE, and team technical leads
 * Holding joint Sprint Review meetings with all teams
