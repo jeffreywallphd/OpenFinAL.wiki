@@ -37,7 +37,7 @@ As you use git and GitHub to manage your contributions, follow the guidelines ou
 
 # Role Descriptions
 
-## Product Manager
+## Product Manager (class/ecosystem-level)
 
 ### Position Summary
 The Product Manager leads the vision, strategy, and execution of a product or platform. This role connects user needs, business objectives, and technical capabilities, ensuring the product delivers meaningful value. The PM works closely with engineering, design, research, and stakeholders to guide the product from concept to launch and continuous improvement.
@@ -69,7 +69,7 @@ The Product Manager leads the vision, strategy, and execution of a product or pl
 - Align stakeholders on goals, progress, and trade-offs.
 - Manage risks, dependencies, and timelines.
 
-## Release Train Engineer
+## Release Train Engineer (class/ecosystem-level)
 
 ### Position Summary
 The Release Train Engineer (RTE) is a servant leader and coach for the Agile Release Train (ART). The RTE facilitates ART processes, events, and continuous improvement, helping teams deliver value consistently and predictably. This role removes impediments, manages risks, drives program-level execution, and ensures alignment across teams, stakeholders, and leadership.
@@ -106,7 +106,7 @@ The Release Train Engineer (RTE) is a servant leader and coach for the Agile Rel
 - Use data to identify bottlenecks, improve flow, and inform planning.
 - Support decision-making by providing objective insights into ART progress.
 
-## Systems Architect
+## Systems Architect (class/ecosystem-level)
 
 ### Position Summary
 The System Architect defines the overall technical vision, architecture, and system design for the product or solution. This role ensures that the architecture supports current business goals, scales for future needs, and aligns with organizational standards. The System Architect works closely with product management, engineering teams, and stakeholders to guide technical decisions, manage technical risk, and ensure cohesive, high-quality system development.
@@ -175,7 +175,7 @@ The Scrum Product Owner is responsible for maximizing the value delivered by the
 - Support experimentation, A/B testing, and feedback loops.
 - Drive iterative improvement of both the product and the development process.
 
-## Scrum Master
+## Scrum Master (team-level)
 
 ### Position Summary
 The Scrum Master is a servant leader who supports the development team and the organization in applying Scrum effectively. This role facilitates Scrum events, removes impediments, fosters collaboration, and promotes continuous improvement. The Scrum Master works closely with the Product Owner and development team to ensure smooth sprint execution, healthy team dynamics, and alignment with Agile principles.
