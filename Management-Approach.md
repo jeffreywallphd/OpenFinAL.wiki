@@ -174,3 +174,40 @@ The Scrum Product Owner is responsible for maximizing the value delivered by the
 - Analyze user behavior, market trends, and performance metrics to identify improvement opportunities.
 - Support experimentation, A/B testing, and feedback loops.
 - Drive iterative improvement of both the product and the development process.
+
+## Scrum Master
+
+### Position Summary
+The Scrum Master is a servant leader who supports the development team and the organization in applying Scrum effectively. This role facilitates Scrum events, removes impediments, fosters collaboration, and promotes continuous improvement. The Scrum Master works closely with the Product Owner and development team to ensure smooth sprint execution, healthy team dynamics, and alignment with Agile principles.
+
+### Key Responsibilities
+
+#### Facilitation of Scrum Events
+- Plan, schedule, and facilitate Scrum ceremonies including Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective.
+- Ensure events are productive, focused, and time-boxed.
+- Support the team in maintaining transparency through artifacts such as the Sprint Backlog and Increment.
+
+#### Team Support & Coaching
+- Coach the development team on self-organization, accountability, and collaborative problem-solving.
+- Help the team understand and apply Agile values and Scrum principles.
+- Promote a healthy, psychologically safe team environment.
+
+#### Impediment Removal
+- Identify and remove obstacles that block team progress.
+- Help the team address inefficiencies and resolve conflicts.
+- Escalate issues appropriately when action is needed from outside the team.
+
+#### Collaboration With Product Owner
+- Support the Product Owner in maintaining a clear, prioritized backlog.
+- Facilitate effective communication between the Product Owner and development team.
+- Help ensure user stories are well-understood and ready for development.
+
+#### Process Improvement & Metrics
+- Lead continuous improvement efforts based on team feedback and performance data.
+- Monitor key metrics such as velocity, predictability, and flow to guide improvements.
+- Encourage experimentation and learning to enhance team performance.
+
+#### Organizational Alignment
+- Work with other Scrum Masters to improve Agile practices across teams.
+- Support the organization’s adoption of Agile methodologies and culture.
+- Help remove systemic impediments affecting multiple teams.
