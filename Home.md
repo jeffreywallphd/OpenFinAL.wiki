@@ -3,11 +3,15 @@ Open FinAL is an AI-empowered open source financial adaptive learning tool desig
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Open FinAL Product Roadmap
-To ensure strategic focus in the development of Open FinAL, we have developed a strategic roadmap. The roadmap outlines important capabilities to be built into the software over the next 5 years. To view the current roadmap, please visit: [Open FinAL Roadmap](https://github.com/users/jeffreywallphd/projects/9)
+## Review the Open FinAL Product & Ecosystem Roadmaps
+To ensure strategic focus in the development of Open FinAL, we have developed two strategic roadmaps. 
+
+The product roadmap outlines important capabilities to be built into the software over the next 5 years. To view the current roadmap, please visit: [Open FinAL Product Roadmap](https://github.com/users/jeffreywallphd/projects/9/views/1).
+
+The ecosystem management roadmap outlines important management capabilities that will be developed over the next 5 years. To view the current roadmap, please visit: [Open FinAL Ecosystem Management Roadmap](https://github.com/users/jeffreywallphd/projects/9/views/4).
 
 ### Priority of Feature Ideas
-Features should be developed in order of priority as outlined in the roadmap. That priority should set based on the value provided to Open FinAL users through customer discovery activities. We ask that to keep the focus of your software contributions aligned with the roadmap
+Features and tasks should be developed and completed in order of priority as outlined in the roadmaps. That priority should set based on the value provided to Open FinAL users and stakeholders through customer discovery activities. We ask that you keep the focus of your software and ecosystem management contributions aligned with the roadmaps.
 
 ### Contributing New Feature Ideas
 To contribute feature ideas or to see other's ideas for features, please see the [Issues](https://github.com/jeffreywallphd/OpenFinAL/issues) section of this repository. Your ideas are welcome and will be considered for future roadmap updates. Please tag your feature ideas as "enhancements" so they are easy to find. Roadmap features are selected through customer discovery activities to ensure that the roadmap stays well-aligned with users' needs.
