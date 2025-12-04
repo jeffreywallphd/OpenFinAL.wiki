@@ -1,95 +1,217 @@
-# Installation Instructions
-To begin contributing to the repository follow the instructions below. If you are familiar with software development, please follow the quick install instructions. If you are new to software development, a more detailed set of instructions can be found after the quick install instructions.
+    ## **💻 OpenFinAL Software Installation Guide**
 
-## Quick Install Instructions
-1. Ensure you have a version of git installed on your computer appropriate for your operating system
-2. Download and install NodeJS: https://nodejs.org/en/download
-3. Clone the repository: https://github.com/jeffreywallphd/OpenFinAL.git
-5. While in the open-fin-al folder, install the project dependencies in the terminal/command line, by running: npm install
-7. To see the existing software, in a terminal/command line run: npm start
-8. The application should load in an Electron window.
-9. Create a login and configure the environment with desired data API's (and API keys where needed) from the Settings section of the application.
-   * If you choose the AlphaVantage API's, a free key can be obtained here: https://www.alphavantage.co/support/#api-key
-   * If you choose to use Financial Modeling Prep, a free key can be obtained through account signup here: https://site.financialmodelingprep.com/. After signup, the FMP key can be found in the Dashboard.
-10. The software should now be configured and ready to use.
+This guide is for anyone who wants to start using and contributing to the **OpenFinAL** software repository.
 
-## Detailed Install Instructions
-The following instructions provide greater detail for contributors who are new to software development.
+### **Table of Contents**
 
-### Software you may find useful when working on this project
-1. To interact with this repository, you will need a version of git on your computer. Git is a program that allows you to store project files on a local repository on your computer that can communicate with this remote GitHub repository. There are some options that you can use for this purpose:
+* [🚀 **Quick Install Instructions**](#quick-install-instructions)
+* [📚 **Detailed Install Instructions**](#detailed-install-instructions)
+* [🛠️ **Developer Note: Testing the Software**](#developer-note-testing-the-software) 
 
-   * GitHub Desktop (for Windows and Mac): https://desktop.github.com/
-   * Git for Windows: https://gitforwindows.org/
-   * Git for Mac: https://git-scm.com/download/mac
+---
 
-2. To view/edit code, contribute to documentation, or work with the folder and file structure of the software, you will need an integrated development environment (IDE). IDE's have many tools to help you build software. You can also use many IDEs to run git commands using simple user interface tools. 
+## 🚀 Quick Install Instructions
 
-   * A common IDE that supports multiple programming languages is VS Code. 
-   * VS code will also allow you make connections with GitHub and use git through a user interface instead of the terminal/command line. You may still need a tool like Git for Windows for VS code to properly integrate with GitHub.
-   * Download VS Code at: https://code.visualstudio.com/download
+If you are familiar with Git and Node.js, you can be up and running in minutes.
 
-3. This software project utilizes NodeJS. Before you can successfully work on this project, you will need to download NodeJS. NodeJS will also install the node package manager (npm). You will use npm to install Javascript packages and start the software.  
+### **Step 1: Install Prerequisites**
 
-   * Download Node.js at: https://nodejs.org/en/download
+1. **Install Git:** Ensure you have a version of Git installed appropriate for your operating system.  
+   * **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)  
+   * **Verify Installation:** Open the **Command Prompt (CMD)** and type:
 
-   ![Screenshot 2024-03-21 005335](https://github.com/jeffreywallphd/AutoProphet/assets/148374675/d7279af4-e1e1-448d-8915-38d3eac8fcfb)
+```
+git --version
+```
 
-### Setting up the project environment
-To contribute to the software project, you will need to set up the project environment so that you can view the code and run the software for testing purposes. The following steps will help you prepare your environment to run the software.
+   *   
+   * This should display the installed Git version. If it fails, try reinstalling Git.  
+2. **Install Node.js:** Download and install the latest version, which includes npm (Node Package Manager).  
+   * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
 
-1. First, you will need to clone the repository. Cloning a repository copies the code from the GitHub repository to the repository on your local computer. There are multiple tools you can use to clone a repository. If you like command line tools, you can use GitBash, which comes with Git for Windows. If you prefer a graphical user interface, you can use GitHub Destkop or VS Code. 
+### **Step 2: Clone & Configure**
 
-   * You will need the following repository URL to clone this repository: https://github.com/jeffreywallphd/OpenFinAL.git
-   * To clone a repository on GitHub Desktop, click File -> Clone repository. You will then paste the repository URL above and select a location to store the files on your computer.
+Open your Command Prompt (CMD) application and follow these steps:
 
-     ![Screenshot 2024-03-21 004049](https://github.com/jeffreywallphd/AutoProphet/assets/148374675/2a98257c-dea1-40df-abc2-ae74c9448274)
+1. **Navigate to an Empty Folder:** Use the cd (change directory) command to enter the folder where you want to store the project.  
+   * *Tip: Use dir to view contents, and cd .. to move up one folder.*  
+2. **Clone the Repository:**
 
-     ![Screenshot 2024-03-21 004125](https://github.com/jeffreywallphd/AutoProphet/assets/148374675/9f1cba35-5de3-4664-8b27-99f3d81a12e3)
+```
+git clone https://github.com/jeffreywallphd/OpenFinAL.git
+```
 
-   * You can also clone a repository within VS code. Click the source control icon in the left sidebar. Click the Clone Repository button. Paste the repository URL into the bar that appears at the top of the screen and click Clone from URL.
+3. **Navigate to the Project Folder:**
 
-   ![image](https://github.com/jeffreywallphd/AutoProphet/blob/main/documentation/images/vs_code_cloning.png?raw=true)
+```
+cd OpenFinAL
+```
 
-3. With the repository cloned, you are now ready to start the program. If you haven't already done so, you will need to install NodeJS mentioned earlier. To run the program, open the terminal/command line. 
+4. **Create Configuration File:** Create a config folder and a default.json file inside it.  
+   * **Folder Location:** /OpenFinAL/config/  
+   * **File Name:** default.json  
+5. **Add Configuration Content:** Open default.json in any text editor and paste the following content to select your default data providers:
 
-   * VS Code has a terminal built in. To access the terminal in VS Code, Click the View -> Terminal option from the top menu bar. 
-   * You will need to point the terminal to the open-fin-al folder. This can be done with the **cd** command (i.e., change directory). If you are in VS Code, simply type the following and press Enter: **cd open-fin-al**
+```
+{
+   "StockGateway": "AlphaVantageStockGateway",
+   "NewsGateway": "AlphaVantageNewsGateway",
+   "ReportGateway": "SecAPIGateway",
+   "RatioGateway": "AlphaVantageRatioGateway"
+}
+```
 
-   <img width="754" alt="path-open-fin-al" src="https://github.com/user-attachments/assets/8a6dfecc-a327-4fea-89c8-d77124683f8b" />
+6. 
 
-   * Now that the terminal is pointed to the open-fin-al directory, you can install the code resources (i.e., dependencies) the project uses. To do this, type the following command into the terminal: **npm install**
+### **Step 3: Install Dependencies (Development)**
 
-   <img width="829" alt="npm_install" src="https://github.com/user-attachments/assets/1b190a2f-c768-453e-b428-677bc7adea96" />
+Run the following commands in your Command Prompt, inside the OpenFinAL folder:
 
+1. **Install Project Dependencies:**
 
-   * After the dependency packages have been installed, you can start the software by running the command in the terminal: **npm start**
+```
+npm install
+```
 
-   <img width="767" alt="npm_start" src="https://github.com/user-attachments/assets/85d4e2bf-8c53-4fad-87f2-d13b5a785abf" />
+2. Install Development Dependencies:  
+   (These tools, nodemon and concurrently, allow the application to automatically restart and update when you make code changes.)
 
+```
+npm install nodemon concurrently --save-dev
+```
 
-   * Note. If you are using Windows command prompt, you can copy the file path by right clicking on the GitHub folder in your file system and selecting "copy as path". You can paste that after the cd command.
+### **Step 4: Start the Application**
 
-   ![image](https://github.com/jeffreywallphd/AutoProphet/assets/148374675/c383754a-63c0-4745-a8a0-1c7a57f8603a)     
-4. After the install and startup finishes, you should see the desktop interface for the application.
+Run the following command to launch the software:
 
-    <img width="1919" alt="dashboard_OpenFinAL" src="https://github.com/user-attachments/assets/da2cbaad-ba52-4020-aabf-b37c49e7a31c" />
+```
+npm start
+```
 
-5. With the application open, you now need to create a user login and configure the environment settings. Once the application installs necessary data and loads the menu sidebar, click the **Settings** option. The software may automatically place you on the settings page after logging in. 
+The application should open in an **Electron** window.
 
-   a. In the Settings section, select the data providers you would prefer to use for different purposes, such as retrieving stock data, news data, financial reports, etc. Some of the data providers offer free keys with options to upgrade to premium keys. If you are using this software for a university course, your professor may be able to get you a premium key for free for some data providers, such as AlphaVantage.
+### **Step 5: Configure Data Providers**
 
-      * If you choose from the AlphaVantage API's, a free key can be obtained here: https://www.alphavantage.co/support/#api-key. Again, premium keys may be availabe through your professor for free.
-      * If you choose to use Financial Modeling Prep API's, a free key can be obtained through account signup here: https://site.financialmodelingprep.com/. After signup, the key can be found in the Dashboard of the FMP website.
+1. Create a **user login** within the application.  
+2. Go to the **Settings** section.  
+3. Configure the environment by selecting your desired data APIs and entering any required API keys.
 
-6. Whenever you want to start the project to view what your code changes did to the software, simply use the terminal to get to the OpenFinAL folder and run: **npm start**
+| Data Provider | Key Type | Link to Get Key |
+| :---- | :---- | :---- |
+| **AlphaVantage** | Free (or premium via academic access) | [https://www.alphavantage.co/support/\#api-key](https://www.alphavantage.co/support/#api-key) |
+| **Financial Modeling Prep (FMP)** | Free | [https://site.financialmodelingprep.com/](https://site.financialmodelingprep.com/) |
 
-   * If you need to start over at any point by re-cloning the GitHub project, you may also need to repeat these steps.
-   * If you are actively developing, the software should allow you to see you code edits without running npm start each time. Just make sure you save the code files in your IDE and then shift back to the OpenFinAL application and your changes should work automatically. 
+---
 
-NOTE: For further help and instructions on how to use git please refer to [Git Usage](GITUSAGE.md)
+## 📚 Detailed Install Instructions
 
-## Dependencies
-Please see the package.json file in the OpenFinAL folder for a list of the dependencies used in this project.
+This section provides a step-by-step guide for users who are new to programming and the command line.
 
-As a general rule, we are choosing to prefer the ^-style of versioning for npm dependencies to minimize issues with dependency conflicts and still allow for patch and minor updates to be updated automatically. This will require the ocassional updating of dependencies for major releases. 
+### **Part A: Install Necessary Tools**
+
+You will need three main pieces of software: **Git**, **Node.js**, and an **IDE** (Integrated Development Environment) to view and edit code.
+
+#### **1\. Git**
+
+**What it is:** A system that tracks changes to files and allows you to copy and contribute code to this GitHub project.
+
+* **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)  
+* **Verify Installation:** After installation, open the **Command Prompt (CMD)** and type git \--version.
+
+#### **2\. Integrated Development Environment (IDE)**
+
+**What it is:** An advanced text editor that helps you manage, view, and edit the project's code files. It has built-in tools for Git and running terminal commands.
+
+* **Recommendation: VS Code** (Available for all major operating systems).  
+  * **Link:** [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
+
+#### **3\. Node.js**
+
+**What it is:** The runtime environment that allows this JavaScript application to run. Installing it also gives you **npm** (Node Package Manager), which is used to download required code libraries and start the software.
+
+* **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
+
+### **Part B: Set Up the Project Environment**
+
+The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
+
+#### **1\. Clone the Repository and Note the Location**
+
+"Cloning" copies the project code from GitHub to your computer. **It is crucial to know where this folder is saved on your computer.** The folder will be named **OpenFinAL**.
+
+**Option 1: Using VS Code**
+
+1. Open VS Code.  
+2. Click the **Source Control icon** (three interconnected circles) on the left sidebar.  
+3. Click the **Clone Repository** button.  
+4. Paste the repository URL: https://github.com/jeffreywallphd/OpenFinAL.git  
+5. **Select a Location:** Choose an empty folder or a location that is easy for you to find again (e.g., your Desktop or a dedicated Projects folder).
+
+**Option 2: Using GitHub Desktop**
+
+1. Open GitHub Desktop.  
+2. Click **File \> Clone repository**.  
+3. Paste the repository URL.  
+4. Select the **Local Path** (the folder where the repository will be stored). **Write down or remember this path.** The project will be cloned into a folder named **OpenFinAL** inside the path you select.
+
+#### **2\. Navigate and Configure**
+
+1. Open the **Terminal** in VS Code (Go to **View \> Terminal** from the top menu) or open the **Command Prompt (CMD)**.  
+2. **Navigate to the OpenFinAL Folder:** You must point the terminal/CMD to the project folder using the **cd (change directory)** command.  
+   * *If you are using CMD:* Use cd followed by the full path (e.g., cd C:\\Users\\YourName\\Documents\\OpenFinAL).  
+     1. You can obtain your file path by locating the file and right clicking and selecting “Copy as path”  
+   * *If you used VS Code to clone:* Use **File \> Open Folder** in VS Code to open the OpenFinAL folder directly. The terminal should automatically be in the correct location.  
+3. **Create Configuration File:** Once inside the OpenFinAL folder, create a config folder and a file named default.json inside it.  
+   * **Folder Location:** /OpenFinAL/config/  
+   * **File Name:** default.json  
+4. **Add Configuration Content:** Open default.json in your IDE or text editor and paste the following content:
+
+```
+{
+   "StockGateway": "AlphaVantageStockGateway",
+   "NewsGateway": "AlphaVantageNewsGateway",
+   "ReportGateway": "SecAPIGateway",
+   "RatioGateway": "AlphaVantageRatioGateway"
+}
+```
+
+### **Part C: Install Dependencies and Run**
+
+1. **Install Project Dependencies:** Run the following command in the terminal/CMD while you are in the OpenFinAL directory:
+
+```
+npm install
+```
+
+2. **Install Development Dependencies (Optional, Recommended):**
+
+```
+npm install nodemon concurrently --save-dev
+```
+
+3. **Start the Software:** Run the following command:
+
+```
+npm start
+```
+
+4. The application will launch in a desktop window.  
+5. **Configure Data Providers:** After the application loads and you **create a user login**:  
+   1. Click on Settings in the menu sidebar.  
+   2. Select the data providers you want and enter API keys.
+
+| Data Provider | Key Type | Link to Get Key |
+| :---- | :---- | :---- |
+| **AlphaVantage** | Free (or premium via academic access) | [https://www.alphavantage.co/support/\#api-key](https://www.alphavantage.co/support/#api-key) |
+| **Financial Modeling Prep (FMP)** | Free | [https://site.financialmodelingprep.com/](https://site.financialmodelingprep.com/) |
+
+---
+
+## 🛠️ Developer Note: Testing the Software
+
+To properly **test the software** and ensure you have a clean environment that accurately reflects the public repository:
+
+1. **Delete** your local OpenFinAL folder.  
+2. Perform a **fresh git clone** of the repository.  
+3. Run **npm install** as normal.  
+4. **Crucially:** Do not make any manual file changes (especially to the config folder) before running your tests. The software should be tested against a clean installation.
