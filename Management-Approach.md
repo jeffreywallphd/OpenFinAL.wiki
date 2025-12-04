@@ -69,3 +69,39 @@ The Product Manager leads the vision, strategy, and execution of a product or pl
 - Align stakeholders on goals, progress, and trade-offs.
 - Manage risks, dependencies, and timelines.
 
+## Release Train Engineer
+
+### Position Summary
+The Release Train Engineer (RTE) is a servant leader and coach for the Agile Release Train (ART). The RTE facilitates ART processes, events, and continuous improvement, helping teams deliver value consistently and predictably. This role removes impediments, manages risks, drives program-level execution, and ensures alignment across teams, stakeholders, and leadership.
+
+### Key Responsibilities
+
+#### ART Facilitation & Execution
+- Lead and facilitate ART ceremonies including PI Planning, System Demos, Scrum of Scrums, and Inspect & Adapt.
+- Maintain and communicate the ART calendar, milestones, and release schedules.
+- Support teams in delivering value aligned with PI objectives.
+
+#### Coaching & Continuous Improvement
+- Coach Agile teams, Scrum Masters, and stakeholders on Lean-Agile practices.
+- Foster relentless improvement across the ART through retrospectives and data-driven insights.
+- Encourage collaboration, transparency, and self-organization.
+
+#### Risk & Dependency Management
+- Identify, track, and help resolve cross-team risks, impediments, and dependencies.
+- Collaborate with Product Management, System Architects, and leadership to address systemic issues.
+- Facilitate risk management using SAFe techniques (e.g., ROAM).
+
+#### Communication & Alignment
+- Ensure alignment between business owners, product management, development teams, and leadership.
+- Support product strategy execution through coordination of features and capabilities.
+- Provide visibility into ART performance through metrics and reporting.
+
+#### Program Support & Governance
+- Assist with feature readiness, backlog health, and the flow of work across the ART.
+- Ensure compliance with organizational governance, quality, and release standards.
+- Promote the use of tools and processes that improve ART efficiency and transparency.
+
+#### Metrics & Performance Tracking
+- Track and communicate ART flow metrics, predictability, quality indicators, and performance trends.
+- Use data to identify bottlenecks, improve flow, and inform planning.
+- Support decision-making by providing objective insights into ART progress.
