@@ -3,7 +3,7 @@ This page outlines the management strategies and approaches used to govern the d
 # Our Core Agile Approach
 Projects within the Open FinAL ecosystem rely on Agile management principles from the [Scrum framework](https://www.scrum.org/learning-series/what-is-scrum/) for teamwork and the scaled agile framework [(SAFe)](https://framework.scaledagile.com/#big-picture) for cross-team collaboration. The ecosystem is also supported by other common management practices.
 
-## Team-Level Scrum
+## Team-Level Management with Scrum
 The Scrum framework provides a team-level management approach with specific roles and "rituals" (i.e., meetings). The core elements we adopt from the Scrum framework include:
 * Appointing a Product Owner for each team
 * Appointing a Scrum Master for each team
@@ -16,7 +16,7 @@ The Scrum framework provides a team-level management approach with specific role
 
 For a review of the basics of team management using Scrum, visit [Scrum.org](https://www.scrum.org/learning-series/what-is-scrum/what-is-scrum) or view the [Scrum Guide](https://scrumguides.org/scrum-guide.html).
 
-## Scaled Agile Framework (SAFe) for Classroom and Ecosystem Management
+## Classroom and Ecosystem Management with the Scaled Agile Framework (SAFe) 
 The SAFe framework provides a multi-team approach to Agile management. SAFe also consists of a series of specific roles, but with more governance elements. The core elements we adopt from SAFe include:
 * Appointing a Product Manager (PM) (one per class or for every 50-100 people) to work with Product Owners
 * Appointing a Release Train Engineer (RTE) to work with the Product Owner and Scrum Masters
