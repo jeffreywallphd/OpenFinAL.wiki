@@ -105,3 +105,41 @@ The Release Train Engineer (RTE) is a servant leader and coach for the Agile Rel
 - Track and communicate ART flow metrics, predictability, quality indicators, and performance trends.
 - Use data to identify bottlenecks, improve flow, and inform planning.
 - Support decision-making by providing objective insights into ART progress.
+
+## Systems Architect
+
+### Position Summary
+The System Architect defines the overall technical vision, architecture, and system design for the product or solution. This role ensures that the architecture supports current business goals, scales for future needs, and aligns with organizational standards. The System Architect works closely with product management, engineering teams, and stakeholders to guide technical decisions, manage technical risk, and ensure cohesive, high-quality system development.
+
+### Key Responsibilities
+
+#### Architectural Vision & Strategy
+- Develop and communicate the architectural vision and system roadmap.
+- Ensure alignment between business goals, product strategy, and technical design.
+- Define architectural standards, patterns, and best practices.
+
+#### System Design & Technical Leadership
+- Lead high-level system design, including data flows, integration patterns, and platform architecture.
+- Evaluate and select appropriate technologies, tools, and frameworks.
+- Provide technical guidance and support to engineering teams during implementation.
+
+#### Governance & Quality Assurance
+- Ensure system architecture adheres to security, compliance, performance, and scalability requirements.
+- Review designs and code to ensure alignment with architectural standards.
+- Establish architectural checkpoints and contribute to release readiness assessments.
+
+#### Collaboration & Cross-Functional Alignment
+- Partner with Product Management to ensure features and capabilities have clear architectural support.
+- Collaborate with Release Train Engineers, DevOps, UX, and other roles to maintain cohesive system development.
+- Communicate architectural decisions and trade-offs with stakeholders at all levels.
+
+#### Risk & Dependency Management
+- Identify and mitigate technical risks early in the planning process.
+- Manage system-wide dependencies across teams and platforms.
+- Ensure long-term maintainability and extensibility of the system.
+
+#### Continuous Improvement & Innovation
+- Stay current with emerging technologies and industry trends.
+- Recommend innovative solutions to improve system performance and development velocity.
+- Drive technical excellence through mentoring, design workshops, and knowledge sharing.
+
