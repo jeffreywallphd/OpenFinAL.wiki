@@ -69,4 +69,4 @@ Before you begin working in the software on your assigned tasks, be sure to revi
 
 All who contribute to the software should read the documentation on the [Core Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#core-system-architecture). 
 
-If your task includes work on an existing feature, you will also want to review the [Feature-Level Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#feature-level-documentation) for the feature to make sure you understand what has been done and what still needs doing.       
+If your task includes work on an existing feature, you will also want to review the [Feature-Level Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#feature-level-documentation) for the feature to make sure you understand the packages and files used for the feature.       
