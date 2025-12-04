@@ -3,7 +3,7 @@ This Wiki page provides an overview of the different forms of documentation that
 # Core System Architecture
 The core of the software follows the Clean Architecture designed by Robert C. Martin. The Clean Architecture is a variant of the Onion Architecture, in which dependencies between software layers point inward as depicted in the layered circle in the figure below. The inner Entity layer represents the core entities and associated business rules that govern the entities. The Entity layer has no other dependencies. The Interactor layer contains application-specific business rules and depends on entities to complete the logic. The Technology Adapter layer represents interfaces and adapters that allow for highly adaptable software. The Technology Implementation layer represents actual frameworks (e.g., React) and drivers (e.g., MySQL database driver) that allow interactors and entities concrete implementation through the adapters.
 
-Within this architecture, new features often require the following:
+Within this architecture, creating a new feature often requires the following work:
 * [Creating a New UI Page](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-ui-page) and/or [New UI Component](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-ui-component)
 * [Creating a New Interactor](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-interactor) file
 * [Creating a New Gateway](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#creating-a-new-gateway) 
