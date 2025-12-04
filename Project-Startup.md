@@ -64,7 +64,7 @@ Once leadership is in place and your teams are established, begin breaking down 
    * Before saving the task, click the Label button and choose your team number from the list (ex. Team 1 or Team 3). 
    * Click Create to save the task.
 
-# 6. Review Technical Documentation
+# 6. Review the Technical Documentation
 Before you begin working in the software on your assigned tasks, be sure to review the [Technical Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation). 
 
 All who contribute to the software should read the documentation on the [Core Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#core-system-architecture). 
