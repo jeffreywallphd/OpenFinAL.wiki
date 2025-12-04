@@ -55,7 +55,7 @@ The following pages outline core and peripheral features of Open FinAL:
 
 ### AI Model Documentation
 
-## Peripheral Documentation
+## Peripheral Feature Documentation
 
 ### Dark Mode
 [Dark Mode Feature](https://github.com/jeffreywallphd/OpenFinAL/tree/main/documentation/code_related/frontend/darkmode)
