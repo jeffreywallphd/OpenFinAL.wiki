@@ -62,4 +62,11 @@ Once leadership is in place and your teams are established, begin breaking down 
    * In the window that pops up, click on the Task/Story template.
    * Create a meaningful title for the task and fill out the sections of the template.
    * Before saving the task, click the Label button and choose your team number from the list (ex. Team 1 or Team 3). 
-   * Click Create to save the task.     
+   * Click Create to save the task.
+
+# 6. Review Technical Documentation
+Before you begin working in the software on your assigned tasks, be sure to review the [Technical Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation). 
+
+All who contribute to the software should read the documentation on the [Core Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#core-system-architecture). 
+
+If your task includes work on an existing feature, you will also want to review the [Feature-Level Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#feature-level-documentation) for the feature to make sure you understand what has been done and what still needs doing.       
