@@ -14,11 +14,6 @@ To contribute feature ideas or to see other's ideas for features, please see the
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Installation Instructions for Contributors
-To begin contributing to the Open FinAL software, follow the instructions in this Wiki page: [Installation Instructions](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation)
-
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## Disclaimers
 
 ### No Warranty
