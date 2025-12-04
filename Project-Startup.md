@@ -57,7 +57,7 @@ If you will be contributing to development of features within the software, go t
 # 5. Develop Project Tasks for Your First Team Planning Meeting
 Once leadership is in place and your teams are established, begin breaking down the roadmap epics your team was assigned. To do this, you will:
 1. Review the work required by the epic.
-2. Functionally decompose the work into tasks that you can assign to individuals or pairs on your team. Do the following for each task you identify during your planning meeting:
+2. Functionally decompose the work into detailed tasks that you can assign to individuals or pairs on your team. Do the following for each task you identify during your planning meeting:
    * Within the epic on GitHub, click the "Create sub-issue" dropdown and click the "Create sub-issue" option.
    * In the window that pops up, click on the Task/Story template.
    * Create a meaningful title for the task and fill out the sections of the template.
