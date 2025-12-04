@@ -9,7 +9,10 @@ The Scrum framework provides a team-level management approach with specific role
 * Appointing a Scrum Master for each team
 * Appointing a Technical Lead for each team (useful in classroom software development projects to provide mentorship, but not required elsewhere)
 * Managing a Product Backlog and Sprint Backlog 
-* 
+* Holding Sprint Planning meetings bi-weekly (2-week sprints)
+* Holding Daily Scrums as appropriate for context (i.e., on project days in class projects)
+* Holding Sprint Review meetings to get feedback on work completed during a sprint
+* Holding Spring Retrospective meetings to identify areas for continuous improvement
 
 For a review of the basics of team management using Scrum, visit [Scrum.org](https://www.scrum.org/learning-series/what-is-scrum/what-is-scrum) or view the [Scrum Guide](https://scrumguides.org/scrum-guide.html).
 
