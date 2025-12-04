@@ -17,7 +17,17 @@ The Scrum framework provides a team-level management approach with specific role
 For a review of the basics of team management using Scrum, visit [Scrum.org](https://www.scrum.org/learning-series/what-is-scrum/what-is-scrum) or view the [Scrum Guide](https://scrumguides.org/scrum-guide.html).
 
 ## Scaled Agile Framework (SAFe) for Classroom and Ecosystem Management
-For managing multi-team class projects or the larger ecosystem, principles from SAFe
+The SAFe framework provides a multi-team approach to Agile management. SAFe also consists of a series of specific roles, but with more governance elements. The core elements we adopt from SAFe include:
+* Appointing a Product Manager (PM) (one per class or for every 50-100 people) to work with Product Owners
+* Appointing a Release Train Engineer (RTE) to work with the Product Owner and Scrum Masters
+* Appointing a Systems Architecture (SA) to work with the PM, RTE, and team technical leads
+* Holding joint Sprint Review meetings with all teams
+* Planning quarterly (i.e., one semester) for features/enablers/stories (i.e., increment planning)
+* Maintaining cadence across teams through shared scheduling of Scrum rituals
+* Synchronizing planning and work across teams to facilitate cross-team support
+* Utilizing communities of practice for deeper collaboration across teams
+
+For a review of the basics of SAFe, please visit the interactive framework in [SAFe Studio](https://framework.scaledagile.com/).
 
 ## Collaboration Practices
 Please be sure to read through the [Best Coding Practices](BestCodingPractices.md) document before you start collaborating.
