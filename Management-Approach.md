@@ -22,6 +22,7 @@ The SAFe framework provides a multi-team approach to Agile management. SAFe also
 * Appointing a Release Train Engineer (RTE) to work with the Product Owner and Scrum Masters
 * Appointing a Systems Architecture (SA) to work with the PM, RTE, and team technical leads
 * Holding joint Sprint Review meetings with all teams
+* Developing strategic roadmaps to guide long-term development priorities
 * Planning quarterly (i.e., one semester) for features/enablers/stories (i.e., increment planning)
 * Maintaining cadence across teams through shared scheduling of Scrum rituals
 * Synchronizing planning and work across teams to facilitate cross-team support
