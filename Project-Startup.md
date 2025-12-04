@@ -1,7 +1,7 @@
 This Wiki page is designed to help students in universities start team-based course projects. 
 
-# 1. Review the Product Vision and Roadmap
-To start, review the product vision and [roadmap](https://github.com/users/jeffreywallphd/projects/9). You should pay attention to the features that are planned for the year when you are working on the project. These prioritized milestones are what you will work on during the semester.
+# 1. Review the Product Vision and Roadmaps
+To start, review the product vision and the [product roadmap](https://github.com/users/jeffreywallphd/projects/9/views/1) and the [ecosystem management roadmap](https://github.com/users/jeffreywallphd/projects/9/views/4). You should pay attention to the features that are planned for the year you start working on the project. These prioritized milestones are what you should work on during the semester. Depending on team composition, your teams may be able to complete an epic from the product roadmap and ecosystem management roadmap.
 
 # 2. Develop a Project Charter
 After reviewing the roadmap, work to create a project charter. The project charter will include sections and information, such as:
@@ -13,7 +13,7 @@ After reviewing the roadmap, work to create a project charter. The project chart
    * Systems Architect - you will need to select someone for this role
 
 2. Purpose and Objectives:
-   * Describe the core business problem(s) or opportunity(ies) your project will tackle based on the prioritized milestones in the roadmap
+   * Describe the core business problem(s) or opportunity(ies) your project will tackle based on the prioritized milestones in the roadmaps
    * What value will your work provide to users or other key stakeholders?
    * How does the work align with the strategic vision for the product?
    * Objectives: what core outcomes do you expect to meet this semester? 
