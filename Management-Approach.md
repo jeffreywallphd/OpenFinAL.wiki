@@ -35,6 +35,8 @@ Please be sure to read through the [Best Coding Practices](BestCodingPractices.m
 
 As you use git and GitHub to manage your contributions, follow the guidelines outlined in the [Git Practices](GitPractices.md) document. Remember to pull from main regularly to avoid code conflicts.
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Role Descriptions
 
 ## Product Manager (class/ecosystem-level)
