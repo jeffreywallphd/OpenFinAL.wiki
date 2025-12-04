@@ -103,7 +103,7 @@ The application should open in an **Electron** window.
 
 ---
 
-## 📚 detailed-install-instructions
+## **📚detailed-install-instructions**
 
 This section provides a step-by-step guide for users who are new to programming and the command line.
 
@@ -207,7 +207,7 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 
 ---
 
-## 🛠️ developer-note-testing-the-software
+## **🛠️ developer-note-testing-the-software**
 
 To properly **test the software** and ensure you have a clean environment that accurately reflects the public repository:
 
