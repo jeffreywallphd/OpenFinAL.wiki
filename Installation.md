@@ -207,7 +207,7 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 
 ---
 
-## **🛠️ developer-note-testing-the-software**
+## **🛠️developer-note-testing-the-software**
 
 To properly **test the software** and ensure you have a clean environment that accurately reflects the public repository:
 
