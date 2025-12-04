@@ -47,3 +47,6 @@ After reviewing the roadmap, work to create a project charter. The project chart
 6. Risks and Constraints
    * Given the in-scope tasks you will complete this semester, what core risks exist within these tasks? Are there potential privacy or compliance concerns you must account for?
    * What personnel, technical, budget, time or other constraints might limit what you are capable of accomplishing? How can you manage some of these constraints?
+
+# 3. Prepare your System to Work on the Software Product
+If you will be contributing to development of features within the software, go through the [Installation guide](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation). Please note that this is for development of the software for software development and testing, not for software use. Upon completion of the instructions, you should have a working version of the codebase.
