@@ -3,12 +3,11 @@ Open FinAL is an AI-empowered open source financial adaptive learning tool desig
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Review the Open FinAL Product & Ecosystem Roadmaps
-To ensure strategic focus in the development of Open FinAL, we have developed two strategic roadmaps. 
+## Starting a Class Project Around Open FinAL
+Open FinAL is developed by students through class or extra-curricular projects. The surrounding ecosystem is also managed by students through projects. If you are contributing to Open FinAL, please see the [Project Startup](https://github.com/jeffreywallphd/OpenFinAL/wiki/Project-Startup) page.
 
-The product roadmap outlines important capabilities to be built into the software over the next 5 years. To view the current roadmap, please visit: [Open FinAL Product Roadmap](https://github.com/users/jeffreywallphd/projects/9/views/1).
-
-The ecosystem management roadmap outlines important management capabilities that will be developed over the next 5 years. To view the current roadmap, please visit: [Open FinAL Ecosystem Management Roadmap](https://github.com/users/jeffreywallphd/projects/9/views/4).
+## Product and Ecosystem Roadmaps
+Open FinAL is governed by two roadmaps. The [product roadmap](https://github.com/users/jeffreywallphd/projects/9/views/1) governs the priority in which product features will be built. Please follow this roadmap. If you would like to see other features not listed on the roadmap, please see the section below. The [ecosystem management roadmap](https://github.com/users/jeffreywallphd/projects/9/views/4) governs how management of the open-source ecosystem around the product will be implemented. These two 5-year roadmaps are based on customer discovery data and should not be altered without further customer discovery that validates new directions of the product.
 
 ### Priority of Feature Ideas
 Features and tasks should be developed and completed in order of priority as outlined in the roadmaps. That priority should set based on the value provided to Open FinAL users and stakeholders through customer discovery activities. We ask that you keep the focus of your software and ecosystem management contributions aligned with the roadmaps.
@@ -20,11 +19,6 @@ To contribute feature ideas or to see other's ideas for features, please see the
 
 ## Installation Instructions for Contributors
 To begin contributing to the Open FinAL software, follow the instructions in this Wiki page: [Installation Instructions](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation)
-
-### Collaboration Practices
-Please be sure to read through the [Best Coding Practices](BestCodingPractices.md) document before you start collaborating.
-
-As you use git and GitHub to manage your contributions, follow the guidelines outlined in the [Git Practices](GitPractices.md) document. Remember to pull from main regularly to avoid code conflicts.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
