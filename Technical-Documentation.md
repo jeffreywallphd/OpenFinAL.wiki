@@ -39,7 +39,7 @@ The complementary systems architecture files, namely the webpack and package.jso
 ### Adding New Programming Languages Besides nodeJS
 The core logic of the monolithic desktop application relies on nodeJS. No other programming language should be added to the software architecture without permission of the repository owner. There are few features that can't be built in nodeJS for the core, free parts of the system. Opportunities will exist to add other cloud-based features to the software using other programming languages. However, these paid, cloud features are not apart of the initial roadmap for the product. The software is eing developed primarily as a free, open-source tool to democratize access to financial investing knowledge and skills. Find nodeJS packages to implement your ideas rather than creating complexity to the architecture with additional programming languages. 
 
-# Feature Technical Documentation
+# Feature-Level Documentation
 The following pages outline core and peripheral features of Open FinAL:
 1. Core Feature Documentation
    * AI Model Documentation
