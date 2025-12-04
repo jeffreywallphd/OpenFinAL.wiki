@@ -10,7 +10,7 @@ This guide is for anyone who wants to start using and contributing to the **Open
 
 ---
 
-## **quick-install-instructions**
+## **🚀quick-install-instructions**
 
 If you are familiar with Git and Node.js, you can be up and running in minutes.
 
@@ -103,7 +103,7 @@ The application should open in an **Electron** window.
 
 ---
 
-## 📚 Detailed Install Instructions
+## 📚 detailed-install-instructions
 
 This section provides a step-by-step guide for users who are new to programming and the command line.
 
@@ -207,7 +207,7 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 
 ---
 
-## 🛠️ Developer Note: Testing the Software
+## 🛠️ developer-note-testing-the-software
 
 To properly **test the software** and ensure you have a clean environment that accurately reflects the public repository:
 
