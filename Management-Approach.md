@@ -29,7 +29,7 @@ The SAFe framework provides a multi-team approach to Agile management. SAFe also
 
 For a review of the basics of SAFe, please visit the interactive framework in [SAFe Studio](https://framework.scaledagile.com/).
 
-## Collaboration Practices
+# Coding and Git Management Practices
 Please be sure to read through the [Best Coding Practices](BestCodingPractices.md) document before you start collaborating.
 
 As you use git and GitHub to manage your contributions, follow the guidelines outlined in the [Git Practices](GitPractices.md) document. Remember to pull from main regularly to avoid code conflicts.
