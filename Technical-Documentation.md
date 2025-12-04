@@ -48,11 +48,18 @@ The core logic of the monolithic desktop application relies on nodeJS. No other 
 
 # Feature-Level Documentation
 The following pages outline core and peripheral features of Open FinAL:
-1. Core Feature Documentation
-   * AI Model Documentation
-2. Peripheral Documentation
-   * [Dark Mode Feature](https://github.com/jeffreywallphd/OpenFinAL/tree/main/documentation/code_related/frontend/darkmode)
-   * Recharts for Data Visualization (TODO: Create) 
+
+## Core Feature Documentation
+
+### AI Model Documentation
+
+## Peripheral Documentation
+
+### Dark Mode
+[Dark Mode Feature](https://github.com/jeffreywallphd/OpenFinAL/tree/main/documentation/code_related/frontend/darkmode)
+
+### Recharts for Data Visualization
+TODO: Create documentation 
 
 # Technical Guides and Reports
 The following are technology guides and reports examined by contributors:
