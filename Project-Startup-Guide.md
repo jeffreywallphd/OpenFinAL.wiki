@@ -8,7 +8,7 @@ After understanding the vision of Open FinAL, take a moment to review the curren
 
 # 3. Set Up Communication and Collaboration Tools
 To successfully communicate throughout the semester, as a minimum, you will want:
-* Communication Platform: Discord/Slack/Teams. Discord has been the most common choice (check whether this already exists)
+* Communication Platform: Discord/Slack/Teams (check whether this already exists)
 * Project Management Software: GitHub Projects/Jira/ClickUp/Trello (check whether this already exists)
 * Shared Filesystem: Google Folder/Google Drive (check whether this already exists)
 
