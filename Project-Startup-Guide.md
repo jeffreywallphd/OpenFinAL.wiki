@@ -119,3 +119,7 @@ Once leadership is in place and your teams are established, begin breaking down 
       * The label for your class (ex. MIS 3200 Spring 2026). 
    * Click "Create" to save the task.
    * Repeat this process for each task associated with the epic.
+4. Using the "Assignees" under each task, appoint a member(s) of the team to complete the work.
+
+# 9. Start Working on the Assigned Tasks
+Once you have functionally decomposed the epics into tasks and assigned tasks to individuals, everyone can begin working on the project. 
