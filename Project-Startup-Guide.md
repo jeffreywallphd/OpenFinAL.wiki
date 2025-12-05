@@ -105,12 +105,14 @@ All who contribute to the software should at least read the documentation about 
 
 If your task includes work on an existing feature, you will also want to review the [Feature-Level Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#feature-level-documentation) for the feature to make sure you understand the packages and files used for the feature.
 
-# 8. Develop Project Tasks in your First Team Planning Meeting
+# 8. Conduct your First Sprint Planning Meeting
 Once leadership is in place and your teams are established, begin breaking down the roadmap epics your team was assigned. To do this, you will:
-1. Review the work required by the epic.
+1. Review the work required by the epic assigned to your team.
 2. Functionally decompose the work into detailed tasks that you can assign to individuals or pairs on your team. Do the following for each task you identify during your planning meeting:
-   * Within the epic on GitHub, click the "Create sub-issue" dropdown and click the "Create sub-issue" option.
+   * Within the assigned epic on GitHub, click the "Create sub-issue" dropdown and click the "Create sub-issue" option.
    * In the window that pops up, click on the Task/Story template.
    * Create a meaningful title for the task and fill out the sections of the template.
-   * Before saving the task, click the Label button and choose your team number from the list (ex. Team 1 or Team 3). 
-   * Click Create to save the task.
+   * Before saving the task, click the Label button and select two labels: 
+      * The label for your team number (ex. Team 1 or Team 3).
+      * The label for your class (ex. MIS 3200 Spring 2026). 
+   * Click "Create" to save the task.
