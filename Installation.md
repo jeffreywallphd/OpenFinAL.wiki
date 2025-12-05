@@ -23,8 +23,7 @@ If you are familiar with Git and Node.js, you can be up and running in minutes.
 ```
 git --version
 ```
-
-   *   
+ 
    * This should display the installed Git version. If it fails, try reinstalling Git.  
 2. **Install Node.js:** Download and install the latest version, which includes npm (Node Package Manager).  
    * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
