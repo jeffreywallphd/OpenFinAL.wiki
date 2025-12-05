@@ -21,9 +21,9 @@ The SAFe framework provides a multi-team approach to Agile management. SAFe also
 * Appointing a [Product Manager](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#product-manager-classecosystem-level) (PM) (one per class or for every 50-100 people) to work with Product Owners
 * Appointing a [Release Train Engineer](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#release-train-engineer-classecosystem-level) (RTE) to work with the Product Owner and Scrum Masters
 * Appointing a [Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#systems-architect-classecosystem-level) (SA) to work with the PM, RTE, and team technical leads
-* Holding joint Sprint Review meetings with all teams
+* Holding joint Sprint Review meetings (i.e., System Demos) with all teams and key stakeholders
 * Developing strategic roadmaps to guide long-term development priorities
-* Planning quarterly (i.e., one semester) for features/enablers/stories (i.e., increment planning)
+* Planning increments (i.e., one semester) for features/enablers/stories (i.e., increment planning)
 * Maintaining cadence across teams through shared scheduling of Scrum rituals
 * Synchronizing planning and work across teams to facilitate cross-team support
 * Utilizing communities of practice for deeper collaboration across teams
