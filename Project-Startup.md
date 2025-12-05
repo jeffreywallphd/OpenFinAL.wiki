@@ -15,14 +15,41 @@ To successfully communicate throughout the semester, as a minimum, you will want
 # 4. Appoint Class/Ecosystem-Level Leadership
 Per the approved [Management Approach](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach), the following positions should be established:
 
-* Product Manager
-* Release Train Engineer
-* Systems Architect (if software engineering will occur)
+* Product Manager - role description in Management Approach documentation
+* Release Train Engineer - role description in Management Approach documentation
+* Systems Architect (if software engineering will occur) - role description in Management Approach documentation
 
-Individuals should self-nominate for a position and submit a resume and cover letter for review to the advisor in charge of the class/ecosystem. The advisor may also seek feedback on the candidates from other class/ecosystem members through a survey. The advisor will then appoint individuals to the roles.  
+Individuals should self-nominate for a position and submit a resume and cover letter for review to the advisor in charge of the class/ecosystem. 
+
+The advisor may also seek feedback on the candidates from class/ecosystem members through a survey. 
+
+The advisor will then appoint individuals to the roles.
 
 # 5. Develop a Project Charter
-After reviewing the roadmap and management approach, work with others to create a project charter to contribute to the roadmap aligning your team management with Open FinAL's management approach. The project charter will include sections and information, such as:
+After reviewing the roadmap and management approach, work with others to create a project charter that aligns with the roadmap priorities and ecosystem management approach. Please follow the subsections below to help you develop a strong charter.
+
+## 5.1 Identify the Assigned Epics
+An epic is a large chunk of work that can be assigned to one or more teams. Look through the roadmaps to identify which epics are assigned to your class. Read through the epics to understand the work you will need to accomplish over the project time period. 
+
+## 5.2 Conduct a Talent Assessment
+Part of the charter will require you to identify what teams need to be created and who will be assigned to what team. To do this well, you will need to assess the skills that will be needed to accomplish the work in the assigned epics. You will then determine who in the class possesses these skills and at what level. 
+
+## 5.3 Establish Teams 
+Create the teams to complete the work for the epics. Use the results of your talent analysis to help you assign members to teams, ensuring that each team has the necessary talent to succeed. Be fair and thoughtful in your assignment of members to teams.
+
+Per the approved [Management Approach](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach), the following positions should be established on each team:
+* Product Owner - role description in Management Approach documentation
+* Scrum Master - role description in Management Approach documentation
+* Technical Lead (if software engineering will occur; this role provides technical mentorship to the team)
+
+Reporting structure:
+* The Product Owner reports to the Product Manager
+* The Scrum Master reports to the Release Train Engineer
+* The Technical Lead reports to the Systems Architect (if software engineering will occur)
+
+## 5.4 Write the Project Charter
+
+The project charter will include sections and information, such as:
 1. Basic Information:
    * Project Name
    * Start Date and End Date
