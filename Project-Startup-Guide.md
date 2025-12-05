@@ -108,7 +108,8 @@ If your task includes work on an existing feature, you will also want to review 
 # 8. Conduct your First Sprint Planning Meeting
 Once leadership is in place and your teams are established, begin breaking down the roadmap epics your team was assigned. To do this, you will:
 1. Review the work required by the epic assigned to your team.
-2. Functionally decompose the work into detailed tasks that you can assign to individuals or pairs on your team. Do the following for each task you identify during your planning meeting:
+2. Functionally decompose the work required for each epic into detailed tasks that you can assign to individuals or pairs on your team. 
+3. Do the following for each epic that your team was assigned:
    * Within the assigned epic on GitHub, click the "Create sub-issue" dropdown and click the "Create sub-issue" option.
    * In the window that pops up, click on the Task/Story template.
    * Create a meaningful title for the task.
@@ -117,3 +118,4 @@ Once leadership is in place and your teams are established, begin breaking down 
       * The label for your team number (ex. Team 1 or Team 3).
       * The label for your class (ex. MIS 3200 Spring 2026). 
    * Click "Create" to save the task.
+   * Repeat this process for each task associated with the epic.
