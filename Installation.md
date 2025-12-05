@@ -10,7 +10,7 @@ This guide is for anyone who wants to start using and contributing to the **Open
 
 ---
 
-## **🚀quick-install-instructions**
+## **🚀Quick-install-instructions**
 
 If you are familiar with Git and Node.js, you can be up and running in minutes.
 
