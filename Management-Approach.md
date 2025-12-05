@@ -48,12 +48,12 @@ The Product Manager leads the vision, strategy, and execution of a product or pl
 
 #### Product Strategy & Vision
 - Define and communicate a clear product vision and roadmap.
-- Conduct market, competitor, and user research to identify opportunities.
+- Work with Product Owners and other stakeholders to conduct market, competitor, and user research to identify opportunities.
 - Establish success metrics and align product goals with organizational priorities.
 
 #### Requirements & Planning
-- Translate user needs into epics, features, and user stories.
-- Prioritize the product backlog using data and stakeholder input.
+- Work with RTE, Product Owners, and Scrum Masters to translate user needs into epics, features, and user stories.
+- Prioritize the release train backlog using data and stakeholder input.
 - Coordinate planning and estimation with engineering and design teams.
 
 #### Execution & Delivery
@@ -62,7 +62,7 @@ The Product Manager leads the vision, strategy, and execution of a product or pl
 - Monitor product performance and identify areas for improvement.
 
 #### User Insights & Validation
-- Gather voice-of-customer insights through interviews, surveys, and analytics.
+- Work with Product Owners to Gather voice-of-customer insights through interviews, surveys, and analytics.
 - Validate solutions through prototypes, usability testing, and experiments.
 - Advocate for the customer throughout the product lifecycle.
 
@@ -79,7 +79,7 @@ The Release Train Engineer (RTE) is a servant leader and coach for the Agile Rel
 ### Key Responsibilities
 
 #### ART Facilitation & Execution
-- Lead and facilitate ART ceremonies including PI Planning, System Demos, Scrum of Scrums, and Inspect & Adapt.
+- Lead and facilitate ART ceremonies including Product Increment (PI) Planning, System Demos, Scrum of Scrums, and Inspect & Adapt.
 - Maintain and communicate the ART calendar, milestones, and release schedules.
 - Support teams in delivering value aligned with PI objectives.
 
@@ -99,7 +99,7 @@ The Release Train Engineer (RTE) is a servant leader and coach for the Agile Rel
 - Provide visibility into ART performance through metrics and reporting.
 
 #### Program Support & Governance
-- Assist with feature readiness, backlog health, and the flow of work across the ART.
+- Assist Product Manager with feature readiness, backlog health, and the flow of work across the ART.
 - Ensure compliance with organizational governance, quality, and release standards.
 - Promote the use of tools and processes that improve ART efficiency and transparency.
 
@@ -148,12 +148,12 @@ The System Architect defines the overall technical vision, architecture, and sys
 ## Product Owner (team-level)
 
 ### Position Summary
-The Scrum Product Owner is responsible for maximizing the value delivered by the development team. This role defines and prioritizes the product backlog, represents customer and stakeholder needs, and ensures the team builds the right features to achieve business outcomes. The Product Owner collaborates closely with the Scrum Master, development team, and stakeholders to refine requirements, clarify priorities, and validate delivered increments.
+The Product Owner is responsible for maximizing the value delivered by the development team. This role defines and prioritizes the product backlog, represents customer and stakeholder needs, and ensures the team builds the right features to achieve business outcomes. The Product Owner collaborates closely with the Scrum Master, development team, and stakeholders to refine requirements, clarify priorities, and validate delivered increments. The Product Owner reports to the Product Manager.
 
 ### Key Responsibilities
 
 #### Product Vision & Backlog Management
-- Maintain and communicate a clear product vision and roadmap.
+- Work with the Product manager to maintain and communicate a clear product vision and roadmap.
 - Own the product backlog, ensuring items are well-defined, prioritized, and ready for development.
 - Write user stories with clear acceptance criteria aligned to customer and business needs.
 
@@ -180,7 +180,7 @@ The Scrum Product Owner is responsible for maximizing the value delivered by the
 ## Scrum Master (team-level)
 
 ### Position Summary
-The Scrum Master is a servant leader who supports the development team and the organization in applying Scrum effectively. This role facilitates Scrum events, removes impediments, fosters collaboration, and promotes continuous improvement. The Scrum Master works closely with the Product Owner and development team to ensure smooth sprint execution, healthy team dynamics, and alignment with Agile principles.
+The Scrum Master is a servant leader who supports the development team and the organization in applying Scrum effectively. This role facilitates Scrum events, removes impediments, fosters collaboration, and promotes continuous improvement. The Scrum Master works closely with the Product Owner and development team to ensure smooth sprint execution, healthy team dynamics, and alignment with Agile principles. The Scrum Master reports to the Release Train Engineer.
 
 ### Key Responsibilities
 
