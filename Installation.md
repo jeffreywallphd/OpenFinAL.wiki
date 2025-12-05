@@ -102,7 +102,7 @@ The application should open in an **Electron** window.
 
 ---
 
-## **📚Detailed-install-instructions**
+## **📚Detailed Install Instructions**
 
 This section provides a step-by-step guide for users who are new to programming and the command line.
 
