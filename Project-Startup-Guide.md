@@ -101,7 +101,7 @@ If you will be contributing to development of features within the software, go t
 # 7. Review the Technical Documentation
 Before you begin planning or working in the software on your assigned epics, be sure to review the [Technical Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation). 
 
-All who contribute to the software should read the documentation on the [Core Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#core-system-architecture). 
+All who contribute to the software should at least read the documentation about the [Core Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#core-system-architecture). 
 
 If your task includes work on an existing feature, you will also want to review the [Feature-Level Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#feature-level-documentation) for the feature to make sure you understand the packages and files used for the feature.
 
