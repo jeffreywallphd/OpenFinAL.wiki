@@ -42,6 +42,8 @@ Per the approved [Management Approach](https://github.com/jeffreywallphd/OpenFin
 * Scrum Master - role description in Management Approach documentation
 * Technical Lead (if software engineering will occur; this role provides technical mentorship to the team)
 
+Team size: when possible, teams should not exceed 6 individuals 
+
 Reporting structure:
 * The Product Owner reports to the Product Manager
 * The Scrum Master reports to the Release Train Engineer
