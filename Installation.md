@@ -6,7 +6,7 @@ This guide is for anyone who wants to start using and contributing to the **Open
 
 * [🚀 **Quick Install Instructions**](#quick-install-instructions)
 * [📚 **Detailed Install Instructions**](#detailed-install-instructions)
-* [🛠️ **Developer Note: Testing the Software**](#developer-note-testing-the-software) 
+* [🛠️ **Developer Note: Testing the Software**](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation#%EF%B8%8Fdeveloper-note-testing-the-software) 
 
 ---
 
