@@ -6,7 +6,13 @@ To start, review the product vision and the [product roadmap](https://github.com
 # 2. Review the Ecosystem Management Approach
 After understanding the vision of Open FinAL, take a moment to review the current [management approaches](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach) used within the Open FinAL ecosystem. These approaches are based on Agile management principles from the [Scrum framework](https://www.scrum.org/learning-series/what-is-scrum/) for teamwork and the scaled agile framework [(SAFe)](https://framework.scaledagile.com/#big-picture) for cross-team collaboration, along with other management frameworks. 
 
-# 3. Appoint Class/Ecosystem-Level Leadership
+# 3. Set Up Communication and Collaboration Tools
+To successfully communicate throughout the semester, as a minimum, you will want:
+* Communication Platform: Discord/Slack/Teams. Discord has been the most common choice (check whether this already exists)
+* Project Management Software: GitHub Projects/Jira/ClickUp/Trello (check whether this already exists)
+* Shared Filesystem: Google Folder/Google Drive (check whether this already exists)
+
+# 4. Appoint Class/Ecosystem-Level Leadership
 Per the approved [Management Approach](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach), the following positions should be established:
 
 * Product Manager
@@ -15,7 +21,7 @@ Per the approved [Management Approach](https://github.com/jeffreywallphd/OpenFin
 
 Individuals should self-nominate for a position and submit a resume and cover letter for review to the advisor in charge of the class/ecosystem. The advisor may also seek feedback on the candidates from other class/ecosystem members through a survey. The advisor will then appoint individuals to the roles.  
 
-# 4. Develop a Project Charter
+# 5. Develop a Project Charter
 After reviewing the roadmap and management approach, work with others to create a project charter to contribute to the roadmap aligning your team management with Open FinAL's management approach. The project charter will include sections and information, such as:
 1. Basic Information:
    * Project Name
@@ -60,17 +66,17 @@ After reviewing the roadmap and management approach, work with others to create 
    * Given the in-scope tasks you will complete this semester, what core risks exist within these tasks? Are there potential privacy or compliance concerns you must account for?
    * What personnel, technical, budget, time or other constraints might limit what you are capable of accomplishing? How can you manage some of these constraints?
 
-# 5. Prepare your Computer to Work on the Software Product
+# 6. Prepare your Computer to Work on the Software Product
 If you will be contributing to development of features within the software, go through the [Installation guide](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation). Please note that this is for development of the software for software development and testing, not for software use. Upon completion of the instructions, you should have a working version of the codebase.
 
-# 6. Review the Technical Documentation
+# 7. Review the Technical Documentation
 Before you begin planning or working in the software on your assigned epics, be sure to review the [Technical Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation). 
 
 All who contribute to the software should read the documentation on the [Core Systems Architecture](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#core-system-architecture). 
 
 If your task includes work on an existing feature, you will also want to review the [Feature-Level Documentation](https://github.com/jeffreywallphd/OpenFinAL/wiki/Technical-Documentation#feature-level-documentation) for the feature to make sure you understand the packages and files used for the feature.
 
-# 7. Develop Project Tasks in your First Team Planning Meeting
+# 8. Develop Project Tasks in your First Team Planning Meeting
 Once leadership is in place and your teams are established, begin breaking down the roadmap epics your team was assigned. To do this, you will:
 1. Review the work required by the epic.
 2. Functionally decompose the work into detailed tasks that you can assign to individuals or pairs on your team. Do the following for each task you identify during your planning meeting:
