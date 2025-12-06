@@ -35,6 +35,8 @@ A RACI matrix (Responsible, Accountable, Consulted, Informed) describes how diff
 
 This document can be amended with approval of the faculty advisor, but members should follow the guidance in the matrix.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Coding and Git Management Practices
 Please be sure to read through the [Best Coding Practices](BestCodingPractices.md) document before you start collaborating.
 
