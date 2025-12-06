@@ -37,10 +37,13 @@ This document can be amended with approval of the faculty advisor, but members s
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Coding and Git Management Practices
+# Software Engineering and Documentation Practices
 Please be sure to read through the [Best Coding Practices](BestCodingPractices.md) document before you start collaborating.
 
 As you use git and GitHub to manage your contributions, follow the guidelines outlined in the [Git Practices](GitPractices.md) document. Remember to pull from main regularly to avoid code conflicts.
+
+## Documentation
+To ensure smooth handoff and future maintenance, all teams are expected to document their feature contributions/edits as they design and code them. Documentation should follow the documentation format in the documentation template (TODO: link template). All documentation should be contained within the documentation folder (TODO: link to the documentation folder).  
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
