@@ -1,4 +1,4 @@
-# Open FinAL
+# Open FinAL Vision
 Open FinAL is an AI-empowered open-source financial adaptive learning tool designed for learners by learners to provide financial analytics capabilities at a low cost. The tool is meant to provide finance students and retail investors (i.e., individual investors) with an adaptive learning experience where they can learn and explore investment concepts and financial analytics tools, beginning with a simple set of learning modules and tools and gradually progressing toward more complex modules and advanced tools.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
