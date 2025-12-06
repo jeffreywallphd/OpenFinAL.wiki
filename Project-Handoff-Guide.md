@@ -1,0 +1,1 @@
+TODO: This page will contain details about how to plan for a successful project handoff
