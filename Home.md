@@ -14,6 +14,8 @@ To contribute feature ideas or to see other's ideas for features, please see the
 # Starting a Class Project Around Open FinAL
 Open FinAL is developed by students through class or extra-curricular projects. The surrounding ecosystem is also managed by students through projects. If you are contributing to Open FinAL, please see the [Project Startup Guide](https://github.com/jeffreywallphd/OpenFinAL/wiki/Project-Startup-Guide).
 
+Students should also carefully follow the [Project Termination Guide](https://github.com/jeffreywallphd/OpenFinAL/wiki/Project-Termination-Guide) to ensure that project startup for the next group of students is smooth.
+
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Disclaimers
