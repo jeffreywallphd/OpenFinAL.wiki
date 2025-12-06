@@ -31,7 +31,7 @@ The SAFe framework provides a multi-team approach to Agile management. SAFe also
 For a review of the basics of SAFe, please visit the interactive framework in [SAFe Studio](https://framework.scaledagile.com/).
 
 ## RACI Matrix with Management Expectations
-A RACI matrix (Responsible, Accountable, Consulted, Informed) describes how different activities should be managed. Please review the [RACI Matrix](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/RACI_Matrix.xlsx) for class projects carefully to understand your role.
+A RACI matrix (Responsible, Accountable, Consulted, Informed) describes how different activities should be managed. Please download and review the [RACI Matrix](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/RACI_Matrix.xlsx) for class projects carefully to understand your role.
 
 # Coding and Git Management Practices
 Please be sure to read through the [Best Coding Practices](BestCodingPractices.md) document before you start collaborating.
