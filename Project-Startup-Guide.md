@@ -3,6 +3,8 @@ This Wiki page is designed to help students in universities start team-based cou
 # 1. Review the Product Vision and Roadmaps
 To start, review the [product vision](https://github.com/jeffreywallphd/OpenFinAL/wiki/Product-Vision-Document), the [product roadmap](https://github.com/users/jeffreywallphd/projects/9/views/1), and the [ecosystem management roadmap](https://github.com/users/jeffreywallphd/projects/9/views/4). You should pay attention to the features that are planned for the year you start working on the project. These prioritized milestones are what you should work on during the semester. Depending on team composition, your teams may be able to complete an epic from the product roadmap and ecosystem management roadmap.
 
+You may also benefit from reviewing the [Competitor Benchmarking Matrix](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/BenchmarkingMatrix.xlsx)
+
 # 2. Review the Ecosystem Management Approach
 After understanding the vision of Open FinAL, take a moment to review the current [management approaches](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach) used within the Open FinAL ecosystem. These approaches are based on Agile management principles from the [Scrum framework](https://www.scrum.org/learning-series/what-is-scrum/) for teamwork and the scaled agile framework [(SAFe)](https://framework.scaledagile.com/#big-picture) for cross-team collaboration, along with other management frameworks. 
 
