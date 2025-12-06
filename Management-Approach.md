@@ -36,6 +36,23 @@ A RACI matrix (Responsible, Accountable, Consulted, Informed) describes how diff
 
 This document can be amended with approval of the faculty advisor, but members should follow the guidance in the matrix.
 
+## Managing Scrum and SAFe Ceremonies
+The following Agile ceremonies should be held throughout the semester.
+
+### Sprint Planning Meetings
+Before holding the Sprint Planning Meeting, the Product Owner and Scrum Master should meet to break down epics into detailed tasks with clear acceptance criteria for the upcoming sprint. The Product Owner will prioritize the tasks in the backlog prior to the meeting. The Scrum Master leads the Sprint Planning Meeting with the team at the beginning of each sprint. The following occurs during the Spring Planning Meeting:
+1. The Scrum Master does the following for each task in the backlog:
+   * Reviews the task with the team a verifies that the task and acceptance criteria are clear and that no acceptance criteria are missing
+   * Engages the team in planning poker or a similar estimation technique to identify how complex the task is
+   * Assigns a person or pair to complete the task
+2. The team verifies that the assigned work appears completable before the sprint deadline
+3. The Scrum Master updates the assignments in the project management software  
+
+### Daily Scrums
+The Scrum Master should lead a daily scrum meeting on all project workdays. This should be a short meeting, less than 10 minutes. Follow the [Scrum Meeting Minutes Template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project%20management/scrum_ceremonies/TemplateDailyScrumMeetingMinutes.docx) to help you run and document these meetings.
+
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Software Engineering and Documentation Practices
