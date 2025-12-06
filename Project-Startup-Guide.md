@@ -37,7 +37,9 @@ Part of the charter will require you to identify what teams need to be created a
 The following Excel spreadsheet offers a simple [talent assessment template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/TalentAssessmentTemplate.xlsx) to download and store on your shared file storage system.  
 
 ## 5.3 Establish Teams 
-Create the teams to complete the work for the epics. Use the results of your talent analysis to help you assign members to teams, ensuring that each team has the necessary talent to succeed. Be fair and thoughtful in your assignment of members to teams.
+Create the teams to complete the work for the epics. Use the results of your talent analysis to help you assign members to teams, ensuring that each team has the necessary talent to succeed. Be fair and thoughtful in your assignment of members to teams. 
+
+The [talent assessment template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/TalentAssessmentTemplate.xlsx) has a column for team assignment and a sheet that tracks how many people have been assigned to each team.
 
 Per the approved [Management Approach](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach), the following positions should be established on each team:
 * Product Owner - role description in Management Approach documentation
