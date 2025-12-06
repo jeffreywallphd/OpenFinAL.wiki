@@ -37,7 +37,7 @@ As you use git and GitHub to manage your contributions, follow the guidelines ou
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Role Descriptions
+# Appendix: Role Descriptions
 
 ## Product Manager (class/ecosystem-level)
 
