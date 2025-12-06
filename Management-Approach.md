@@ -7,7 +7,7 @@ Projects within the Open FinAL ecosystem rely on Agile management principles fro
 The Scrum framework provides a team-level management approach with specific roles and "rituals" (i.e., meetings). The core elements we adopt from the Scrum framework include:
 * Appointing a [Product Owner](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#product-owner-team-level) for each team
 * Appointing a [Scrum Master](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#scrum-master-team-level) for each team
-* Appointing a Technical Lead for each team (useful for mentorship in classroom software projects)
+* Appointing a Technical Mentor for each team (useful for mentorship in classroom software projects)
 * Managing a Product Backlog and Sprint Backlog 
 * Holding Sprint Planning meetings bi-weekly (2-week sprints)
 * Holding Daily Scrums as appropriate for context (i.e., on project days in class projects)
