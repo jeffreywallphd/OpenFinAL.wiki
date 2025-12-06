@@ -42,7 +42,7 @@ Please be sure to read through the [Best Coding Practices](BestCodingPractices.m
 
 As you use git and GitHub to manage your contributions, follow the guidelines outlined in the [Git Practices](GitPractices.md) document. Remember to pull from main regularly to avoid code conflicts.
 
-## Documentation
+## Documentation Management
 To ensure smooth handoff and future maintenance, all teams are expected to document their feature contributions/edits as they design and code them. Documentation should follow the documentation format in the documentation template (TODO: link template). All documentation should be contained within the documentation folder (TODO: link to the documentation folder).  
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
