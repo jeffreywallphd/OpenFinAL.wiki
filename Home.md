@@ -16,23 +16,23 @@ Open FinAL is developed by students through class or extra-curricular projects. 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Disclaimers
+# Disclaimers
 
-### No Warranty
+## No Warranty
 This software is provided "as is" without any warranty of any kind, express or implied. This includes, but is not limited to, the warranties of merchantability, fitness for a particular purpose, and non-infringement.
 
-### Disclaimer of Liability
+## Disclaimer of Liability
 The authors and copyright holders of this software disclaim all liability for any damages, including incidental, consequential, special, or indirect damages, arising from the use or inability to use this software.
 
-### General Use Disclaimer
+## General Use Disclaimer
 The authors of this software are not financial experts. This software should not be used to replace the expert advice of financial professionals. The information and functionality of this software is for research and educational purposes. Consult a licensed professional for investing advice.
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Acknowledgments
+# Acknowledgments
 All gratitude to the Michigan Tech students who worked on this project to develop IT and FinTech knowledge and skills through their coursework and share their contributions.
 
-### Core Contributors
+## Core Contributors
 * Jeffrey Wall - Faculty Advisor
 * Divy Patel - Graduate Research Assistant - March 2024 - April 2025
 * Yaman Aljnadi - Graduate Research Assistant - January 2025 - April 2025
