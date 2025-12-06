@@ -9,6 +9,9 @@ If any of the following documents were changed and the changes were approved by 
 * Revised Project Startup Guide wiki page
 * Revised Project Termination Guide wiki page
 
+## 2.1 New Important Support Documents
+If you added any new important support documents to the repository, make sure that those documents are listed above and that they are referenced and linked in the appropriate areas of the repository (e.g., Project Startup Guide, Management Approach, etc.). 
+
 # 2. Ensure All Feature Documentation is Up-to-Date 
 Make sure that feature documentation exists for each feature that you worked on during the semester. 
 
