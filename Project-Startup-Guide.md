@@ -54,50 +54,9 @@ Reporting structure:
 * The Technical Lead reports to the Systems Architect (if software engineering will occur)
 
 ## 5.4 Write the Project Charter
+Write a project charter to outline the purpose of the project, key stakeholders, the scope of the work, roles and team responsibilities, expectations and governance, your management approach, and project risks and constraints. 
 
-The project charter will include sections and information, such as:
-1. Basic Information:
-   * Project Name
-   * Start Date and End Date
-   * Product Manager - you will need to select someone for this role
-   * Release Train Engineer - you will need to select someone for this role
-   * Systems Architect - you will need to select someone for this role
-
-2. Purpose and Objectives:
-   * Describe the core business problem(s) or opportunity(ies) your project will tackle based on the prioritized milestones in the roadmaps
-   * What value will your work provide to users or other key stakeholders?
-   * How does the work align with the strategic vision for the product?
-   * Objectives: what core outcomes do you expect to meet this semester? 
-   * How will you know you have successfully achieved the desired outcomes (i.e., metrics/key performance indicators)? What are you core success metrics?
-
-3. Key Stakeholders:
-   * List key stakeholders who will be affected by the work you will complete this semester
-   * You can consider organizing the stakeholders using frameworks like RACI (Responsible, Accountable, Consulted, and Informed)
-
-4. Scope of Work:
-   * Given the priorities in the product roadmap and the number of available teams, what features and tasks are in-scope?
-   * What boundaries and practices will help you avoid out-of-scope features and tasks?
-   * What percent of time is allocated to managing technical debt (i.e., bugs, code refactoring, architectural improvements, etc.)? How will you decide which technical debt management tasks you will complete?
-
-5. Roles and Responsibilities:
-   * What teams will exist?
-   * How will the prioritized work be spread across the teams?
-   * What roles will exist on the teams (e.g., Scrum Master, Product Owner, Technical Lead, Members)?
-   * You will need to do a talent assessment to determine what skills are needed and who has those skills. Who needs to be on each team?
-   * How will cross-team communication and work occur (e.g., reporting structures, communities of practice, etc.)?
-
-6. Expectations and Governance:
-   * What core values, norms, and expectations do you hold?
-   * How will you escalate issues with team members?
-   * How will you escalate technical or management issues that your team is struggling with?
-   * How will cross-team decisions be made (e.g., communities of practice, product manager, etc.)?
-   * What types of decisions require approval from the Product Manager, Release Train Engineering, and/or Systems Architect?
-   * What types of decisions should include the professor?
-   * How will you manage the GitHub repository and the contributions submitted (e.g., gitflow vs. trunk-based vs. hybrid approach)?
-
-7. Risks and Constraints
-   * Given the in-scope tasks you will complete this semester, what core risks exist within these tasks? Are there potential privacy or compliance concerns you must account for?
-   * What personnel, technical, budget, time or other constraints might limit what you are capable of accomplishing? How can you manage some of these constraints?
+The [project charter template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/ProjectCharterTemplate.docx) contains questions to help you write a charter.
 
 # 6. Prepare your Computer to Work on the Software Product
 If you will be contributing to development of features within the software, go through the [Installation guide](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation). Please note that this is for development of the software for software development and testing, not for software use. Upon completion of the instructions, you should have a working version of the codebase.
