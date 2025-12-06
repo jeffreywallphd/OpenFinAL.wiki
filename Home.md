@@ -3,8 +3,6 @@ Open FinAL will become an AI-empowered open-source financial adaptive learning t
 
 The following is a more comprehensive version of the [product vision](https://github.com/jeffreywallphd/OpenFinAL/wiki/Product-Vision-Document) 
 
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## Product and Ecosystem Roadmaps
 Open FinAL is governed by two roadmaps. The [product roadmap](https://github.com/users/jeffreywallphd/projects/9/views/1) governs the priority in which product features will be built. Please follow this roadmap. If you would like to see other features not listed on the roadmap, please see the section below. The [ecosystem management roadmap](https://github.com/users/jeffreywallphd/projects/9/views/4) governs how management of the open-source ecosystem around the product will be implemented. These two 5-year roadmaps are based on customer discovery data and should not be altered without further customer discovery that validates new directions of the product.
 
