@@ -11,8 +11,8 @@ The Scrum framework provides a team-level management approach with specific role
 * Managing a Product Backlog and Sprint Backlog 
 * Holding Sprint Planning meetings bi-weekly (2-week sprints)
 * Holding Daily Scrums as appropriate for context (i.e., on project days in class projects)
-* Holding Sprint Review meetings to get feedback on work completed during a sprint (replaced by System Demos by SAFe)
-* Holding Spring Retrospective meetings to identify areas for continuous improvement
+* Sprint Review Meetings are replaced by class-level System Demos 
+* Holding Sprint Retrospective meetings to identify areas for continuous improvement
 
 For a review of the basics of team management using Scrum, visit [Scrum.org](https://www.scrum.org/learning-series/what-is-scrum/what-is-scrum) or view the [Scrum Guide](https://scrumguides.org/scrum-guide.html).
 
@@ -21,8 +21,9 @@ The SAFe framework provides a multi-team approach to Agile management. SAFe also
 * Appointing a [Product Manager](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#product-manager-classecosystem-level) (PM) (one per class or for every 50-100 people) to work with Product Owners
 * Appointing a [Release Train Engineer](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#release-train-engineer-classecosystem-level) (RTE) to work with the Product Owner and Scrum Masters
 * Appointing a [Systems Architect](https://github.com/jeffreywallphd/OpenFinAL/wiki/Management-Approach#systems-architect-classecosystem-level) (SA) to work with the PM, RTE, and team technical leads
-* Holding joint Sprint Review meetings (i.e., System Demos) with all teams and key stakeholders
-* Developing strategic roadmaps to guide long-term development priorities
+* Holding System Demos (i.e., joint Sprint Review meetings) with all teams and key stakeholders
+* Holding leadership retrospectives with PM, RTE, SA, SMs, and POs to ensure continuous improvement of class operations
+* Developing a product vision and strategic roadmaps to guide long-term development priorities
 * Planning increments (i.e., one semester) for features/enablers/stories (i.e., increment planning)
 * Maintaining cadence across teams through shared scheduling of Scrum rituals
 * Synchronizing planning and work across teams to facilitate cross-team support
