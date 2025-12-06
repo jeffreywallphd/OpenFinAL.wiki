@@ -65,10 +65,10 @@ The Release Train Engineer runs the Systems Demo meeting. The following occurs d
 3. The Srum Masters take turns demoing the work their team completed during the sprint.
 4. During the meeting, the faculty advisor and stakeholders can ask questions and provide feedback to teams.
 
-### Team and Leadership Retrospective Meetings
-At the end of each sprint and after the System Demo, each team holds a Team Retrospective Meeting. The Scrum Master leads the retrospective meeting. Srcum Masters can use the [Retrospective Meeting Minutes Template]() to help them run and document the meeting. 
+### Managing Team and Leadership Retrospective Meetings
+At the end of each sprint and after the System Demo, each team holds a Team Retrospective Meeting. The Scrum Master leads the retrospective meeting. Srcum Masters can use the [Retrospective Meeting Minutes Template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project%20management/scrum_ceremonies/TemplateRetrospectiveMinutes.docx) to help them run and document the meeting. 
 
-After each team completes their retrospective meeting, the Product Manager, Release Train Engineer, Systems Architect, and the Product Owners and Scrum Masters should meet for a Leadership Retrospective Meeting. The Release Train Engineer leads the leadership retrospective meeting. The meeting should focus on class-level concerns and cross-team collaboration. The Release Train Engineer can also use the [Retrospective Meeting Minutes Template]() to help them run and document the meeting.
+After each team completes their retrospective meeting, the Product Manager, Release Train Engineer, Systems Architect, and the Product Owners and Scrum Masters should meet for a Leadership Retrospective Meeting. The Release Train Engineer leads the leadership retrospective meeting. The meeting should focus on class-level concerns and cross-team collaboration. The Release Train Engineer can also use the [Retrospective Meeting Minutes Template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project%20management/scrum_ceremonies/TemplateRetrospectiveMinutes.docx) to help them run and document the meeting.
 
 Scrum Masters and the Release Train Engineer manage the implementation of the suggested changes. 
 
