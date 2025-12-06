@@ -1,7 +1,7 @@
 # Open FinAL Product Vision
 Open FinAL will become an AI-empowered open-source financial adaptive learning tool designed for learners by learners to provide financial analytics capabilities at a low cost. The tool will provide students and retail investors (i.e., individual investors) with an adaptive learning experience where they can learn and explore investment concepts and financial analytics tools, beginning with a simple set of learning modules and tools and gradually progressing toward more complex modules and advanced tools. The software and learning modules will adapt to the users knowledge, investment goals, and risk preferences.
 
-The following is a more comprehensive version of the [product vision]() 
+The following is a more comprehensive version of the [product vision](https://github.com/jeffreywallphd/OpenFinAL/wiki/Product-Vision-Document) 
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
