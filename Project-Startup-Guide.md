@@ -32,7 +32,9 @@ After reviewing the roadmap and management approach, work with others to create 
 An epic is a large chunk of work that can be assigned to one or more teams. Look through the roadmaps to identify which epics are assigned to your class. Read through the epics to understand the work you will need to accomplish over the project time period. 
 
 ## 5.2 Conduct a Talent Assessment
-Part of the charter will require you to identify what teams need to be created and who will be assigned to what team. To do this well, you will need to assess the skills that will be needed to accomplish the work in the assigned epics. You will then determine who in the class possesses these skills and at what level. 
+Part of the charter will require you to identify what teams need to be created and who will be assigned to what team. To do this well, you will need to assess the skills that will be needed to accomplish the work in the assigned epics. You will then determine who in the class possesses these skills and at what level.
+
+The following Excel spreadsheet offers a simple [talent assessment template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project_startup/TalentAssessmentTemplate.xlsx) to download and store on your shared file storage system.  
 
 ## 5.3 Establish Teams 
 Create the teams to complete the work for the epics. Use the results of your talent analysis to help you assign members to teams, ensuring that each team has the necessary talent to succeed. Be fair and thoughtful in your assignment of members to teams.
