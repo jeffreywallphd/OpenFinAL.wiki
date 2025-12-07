@@ -36,10 +36,12 @@ A RACI matrix (Responsible, Accountable, Consulted, Informed) describes how diff
 
 This document can be amended with approval of the faculty advisor, but members should follow the guidance in the matrix.
 
-## Managing Scrum and SAFe Ceremonies
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Managing Scrum and SAFe Ceremonies
 The following Agile ceremonies should be held throughout the semester.
 
-### Managing Sprint Planning Meetings
+## Managing Sprint Planning Meetings
 Before a Sprint Planning Meeting the Product Owner and Scrum Master should:
 * Meet to break down epics into detailed tasks with clear acceptance criteria for the upcoming sprint.
 * The Scrum Master will enter the tasks into the project management software backlog. 
@@ -53,10 +55,10 @@ The Scrum Master leads the Sprint Planning Meeting with the team at the beginnin
    * The team verifies that the assigned work appears completable before the sprint deadline
 2. The Scrum Master updates the task assignments in the project management software  
 
-### Managing Daily Scrums
+## Managing Daily Scrums
 The Scrum Master should lead a daily scrum meeting on all project workdays, except for days when holding a Sprint Planning Meeting. This should be a short meeting of less than 10 minutes. Follow the [Scrum Meeting Minutes Template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project%20management/scrum_ceremonies/TemplateDailyScrumMeetingMinutes.docx) to help you run and document these meetings.
 
-### Managing System Demos (i.e., Class-level Sprint Reviews)
+## Managing System Demos (i.e., Class-level Sprint Reviews)
 At the end of each sprint, the team will hold a System Demo meeting with the faculty advisor and any other stakeholders that should be in attendance. Members from all teams should be present.
 
 The Release Train Engineer runs the Systems Demo meeting. The following occurs during the meeting:
@@ -65,7 +67,7 @@ The Release Train Engineer runs the Systems Demo meeting. The following occurs d
 3. The Srum Masters take turns demoing the work their team completed during the sprint.
 4. During the meeting, the faculty advisor and stakeholders can ask questions and provide feedback to teams.
 
-### Managing Team and Leadership Retrospective Meetings
+## Managing Team and Leadership Retrospective Meetings
 At the end of each sprint and after the System Demo, each team holds a Team Retrospective Meeting. The Scrum Master leads the retrospective meeting. Srcum Masters can use the [Retrospective Meeting Minutes Template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project%20management/scrum_ceremonies/TemplateRetrospectiveMinutes.docx) to help them run and document the meeting. 
 
 After each team completes their retrospective meeting, the Product Manager, Release Train Engineer, Systems Architect, and the Product Owners and Scrum Masters should meet for a Leadership Retrospective Meeting. The Release Train Engineer leads the leadership retrospective meeting. The meeting should focus on class-level concerns and cross-team collaboration. The Release Train Engineer can also use the [Retrospective Meeting Minutes Template](https://github.com/jeffreywallphd/OpenFinAL/blob/main/documentation/non_technical/project%20management/scrum_ceremonies/TemplateRetrospectiveMinutes.docx) to help them run and document the meeting.
