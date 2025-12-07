@@ -1,4 +1,3 @@
-# **Product Vision Document**
 **Open FinAL**  
 **Last Updated:** 12/06/2025  
 
