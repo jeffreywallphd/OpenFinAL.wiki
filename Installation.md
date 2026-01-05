@@ -165,13 +165,40 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 ## **🏍Sidecar Install Instructions**
 This is not currently a required step, but will be in later updates. Although following these instructions will not break the application, these steps are currently unnecessary. 
 
-The software uses a sidecar pattern to load and use non-nodeJS requirements into the software. The name comes from the motorcycle sidecar that rides alongside a motorcycle. At the moment, the software comes bundled with a version of the graph database neo4j and a specific version of java to support neo4j. 
+The software uses a sidecar pattern to load and use non-nodeJS requirements that OpenFinAL relies on. The name sidecar comes from the motorcycle sidecar that rides alongside a motorcycle. The software sidecar represents tools that are peripheral, but connected to the main codebase. The software will come bundled with a version of the graph database Neo4j and a specific version of Java to support Neo4j. At the time of this writing, the sidecar is only compatible with Windows systems. Sidecar configurations for Mac/Linux need to be created.
+
+To prepare the Windows sidecar in your development environment, you will need to do the following after cloning OpenFinAL:
+1. **Download Neo4j Binaries:** Visit https://neo4j.com/deployment-center/?gdb-selfmanaged&community and download the Neo4j Community Windows Executable. It should be a zip file.
+2. **Download Java Binaries:** Visit https://www.oracle.com/java/technologies/downloads/#jdk25-windows and download the JDK 25 for Windows (x64 Compressed Archive)
+3. Unzip the download files.
+4. Create the following folders in the OpenFinAL application within the OpenFinAL/open-fin-al/resources/ folder:
+   * neo4j-win
+   * java-win
+   * When finished you should see these two folders inside of OpenFinAL/open-fin-al/resources/ 
+   * If the resources folder doesn't exist, just create that first
+4. Once the neo4j-win and java-win folders exist, do the following for both Neo4j and Java: 
+   * Navigate the unzipped folder structure until you enter the folder that contains the bin/ folder and a series of other folders and files.
+   * Copy the contents of the folder (i.e., the bin folder and all of the other folders and files)
+   * Paste the files into the respective OpenFinAL/open-fin-al/resources/ folder (i.e., the neo4j copied files into neo4j-win folder; and the java copied files into the java-win folder.)
+5. If you copied all of the files to the specified file locations, the sidecar should function properly when you start the application. 
 
 ## **🛠️Developer-note-testing-the-software**
 
-To properly **test the software** and ensure you have a clean environment that accurately reflects the public repository:
+If you are jumping back and forth between branches of the repository, it is good to clean your npm install and reinstall the nodeJS dependencies each time you move branches. Some branches may have different dependencies. To do this, run the following command within the Project Folder:
 
-1. **Delete** your local OpenFinAL folder.  
-2. Perform a **fresh git clone** of the repository.  
-3. Run **npm install** as normal.  
-4. **Crucially:** Do not make any manual file changes (especially to the config folder) before running your tests. The software should be tested against a clean installation.
+```
+npm run clean
+```
+
+Then run the following again:
+
+```
+npm install
+```
+
+Although the "npm run clean" command clears important files and dependencies for a clean install, it does not capture every possible difference that may exist between your system and the repository. To properly **test the software** and ensure you have a clean environment that accurately reflects the public repository you can do the following after you make sure your changes are pushed to GitHub to the remote version of your branch:
+
+1. **Delete** your local OpenFinAL folder. Only do this if you have pushed your branch to GitHub. Otherwise, you will delete all of your unsaved work. 
+2. Perform a **fresh git clone** of the repository.
+3. Switch to your branch (e.g., git checkout [your_branch_name]).  
+4. Run **npm install** and **npm start** as normal.  
