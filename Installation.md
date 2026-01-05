@@ -65,7 +65,7 @@ The application should open in an **Electron** window.
 ### **Step 5: Configure The Software**
 To configure the software, you will need to:
 * Create a **user login** within the application.  
-* Go to the **Settings** section of the application and enter data provider informatino. If not configured, it should take you to the Settings page automatically.  
+* Go to the **Settings** section of the application and enter data provider information. If not configured, it should take you to the Settings page automatically.  
 
 | Data Provider | Key Type | Link to Get Key |
 | :---- | :---- | :---- |
@@ -81,7 +81,7 @@ This section provides a step-by-step guide for users who are new to programming 
 
 ### **Part A: Install Necessary Tools**
 
-You will need three main pieces of software: **Git**, **Node.js**, and an **IDE** (Integrated Development Environment) to view and edit code.
+You will need three main software tools to start contributing to OpenFinAL: **Git**, **Node.js**, and an **IDE** (Integrated Development Environment) to view and edit code.
 
 #### **1\. Git**
 
@@ -93,7 +93,7 @@ You will need three main pieces of software: **Git**, **Node.js**, and an **IDE*
 
 #### **2\. Integrated Development Environment (IDE)**
 
-**What it is:** An advanced text editor that helps you manage, view, and edit the project's code files. It has built-in tools for Git and running terminal commands.
+**What it is:** An advanced text editor that helps you manage, view, and edit the project's code files. It also has built-in tools for Git and running terminal commands. You can either use GitBash/CMD/Terminal to run git commands, or use the IDE's graphical version control tools to manage the changes you make to the software.
 
 * **Recommendation: VS Code** (Available for all major operating systems).  
   * **Link:** [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
@@ -118,7 +118,7 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 2. Click the **Source Control icon** (three interconnected circles) on the left sidebar.  
 3. Click the **Clone Repository** button.  
 4. Paste the repository URL: https://github.com/jeffreywallphd/OpenFinAL.git  
-5. **Select a Location:** Choose an empty folder or a location that is easy for you to find again (e.g., your Desktop or a dedicated Projects folder).
+5. **Select a Location:** Choose an empty folder or a location that is easy for you to find again (e.g., your Desktop or a dedicated Projects folder). The project files will be stored in this location.
 
 **Option 2: Using GitHub Desktop**
 
@@ -129,54 +129,35 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 
 #### **2\. Navigate and Configure**
 
-1. Open the **Terminal** in VS Code (Go to **View \> Terminal** from the top menu) or open the **Command Prompt (CMD)**.  
+1. Open the **Terminal** in VS Code (Go to **View \> Terminal** from the top menu) or open the **Windows Command Prompt (CMD) or GitBash** or Mac/Linux Terminal.  
 2. **Navigate to the OpenFinAL Folder:** You must point the terminal/CMD to the project folder using the **cd (change directory)** command.  
    * *If you are using CMD:* Use cd followed by the full path (e.g., cd C:\\Users\\YourName\\Documents\\OpenFinAL).  
      1. You can obtain your file path by locating the file and right clicking and selecting “Copy as path”  
    * *If you used VS Code to clone:* Use **File \> Open Folder** in VS Code to open the OpenFinAL folder directly. The terminal should automatically be in the correct location.  
-3. **Create Configuration File:** Once inside the OpenFinAL folder, create a config folder and a file named default.json inside it.  
-   * **Folder Location:** /OpenFinAL/config/  
-   * **File Name:** default.json  
-4. **Add Configuration Content:** Open default.json in your IDE or text editor and paste the following content:
 
-```
-{
-   "StockGateway": "AlphaVantageStockGateway",
-   "NewsGateway": "AlphaVantageNewsGateway",
-   "ReportGateway": "SecAPIGateway",
-   "RatioGateway": "AlphaVantageRatioGateway"
-}
-```
+### **Part C: Install NodeJS Dependencies and Run the Software**
 
-### **Part C: Install Dependencies and Run**
-
-1. **Install Project Dependencies:** Run the following command in the terminal/CMD while you are in the OpenFinAL directory:
+1. **Install the nodeJS Project Dependencies:** Run the following command in the Terminal/CMD/Gitbash while you are in the OpenFinAL directory:
 
 ```
 npm install
 ```
 
-2. **Install Development Dependencies (Optional, Recommended):**
-
-```
-npm install nodemon concurrently --save-dev
-```
-
-3. **Start the Software:** Run the following command:
+2. **Start the Software:** Run the following command:
 
 ```
 npm start
 ```
 
 4. The application will launch in a desktop window.  
-5. **Configure Data Providers:** After the application loads and you **create a user login**:  
-   1. Click on Settings in the menu sidebar.  
+5. **Configure Data Providers:** After the application loads, you will **configure data providers** and **create a user login**:  
+   1. Click on Settings in the menu sidebar. If not configured, it should take you to the Settings page automatically. 
    2. Select the data providers you want and enter API keys.
-
 | Data Provider | Key Type | Link to Get Key |
 | :---- | :---- | :---- |
 | **AlphaVantage** | Free (or premium via academic access) | [https://www.alphavantage.co/support/\#api-key](https://www.alphavantage.co/support/#api-key) |
 | **Financial Modeling Prep (FMP)** | Free | [https://site.financialmodelingprep.com/](https://site.financialmodelingprep.com/) |
+| **OpenAI** | Free (or paid) | [https://openai.com/api/](https://openai.com/api/) |
 
 ---
 
