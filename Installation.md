@@ -53,7 +53,7 @@ You can now Navigate to the Project Folder:
 ```
 
 ### **Step 3.1: Install the Sidecar Software (optional)**
-The software does not currently use the graph database Neo4j, but it will in a future version. Neo4j will be bundled with the software using the sidecar pattern. If you are unfamiliar with the sidecar pattern, please see the **Install the Sidecar Software Supports**](#sidecar-install-instructions) section of this page. The sidecar currently supports Windows systems, but not Mac/Linux. If you are familiar with the sidecar pattern and downloading binaries, do the following:
+The software does not currently use the graph database Neo4j, but it will in a future version. Neo4j will be bundled with the software using the sidecar pattern. If you are unfamiliar with the sidecar pattern, please see the [🏍 **Install the Sidecar Software Supports**](#sidecar-install-instructions) section of this page. The sidecar currently supports Windows systems, but not Mac/Linux. If you are familiar with the sidecar pattern and downloading binaries, do the following:
 1. Download the 2025 Windows Community Neo4j binaries at: https://neo4j.com/deployment-center/?gdb-selfmanaged&community
 2. Download the JDK 25 compressed archive version of Java at: https://www.oracle.com/java/technologies/downloads/#jdk25-windows
 3. Unzip the binaries. 
@@ -144,7 +144,7 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
    * *If you used VS Code to clone:* Use **File \> Open Folder** in VS Code to open the OpenFinAL folder directly. The terminal should automatically be in the correct location.  
 
 ### **Part B2 (optional): Install the Sidecar Software**
-The current version of the software does not require a Neo4j database, but a future version will. You can follow the instructions in the **Install the Sidecar Software Supports**](#sidecar-install-instructions) section of this document to install Neo4j. However, it is not currently required for OpenFinAL to work correctly. 
+The current version of the software does not require a Neo4j database, but a future version will. You can follow the instructions in the [🏍 **Install the Sidecar Software Supports**](#sidecar-install-instructions) section of this document to install Neo4j. However, it is not currently required for OpenFinAL to work correctly. 
 
 ### **Part C: Install NodeJS Dependencies and Run the Software**
 
@@ -164,6 +164,7 @@ The current version of the software does not require a Neo4j database, but a fut
 5. **Configure Data Providers:** After the application loads, you will **configure data providers** and **create a user login**:  
    1. Click on Settings in the menu sidebar. If not configured, it should take you to the Settings page automatically. 
    2. Select the data providers you want and enter API keys.
+
 | Data Provider | Key Type | Link to Get Key |
 | :---- | :---- | :---- |
 | **AlphaVantage** | Free (or premium via academic access) | [https://www.alphavantage.co/support/\#api-key](https://www.alphavantage.co/support/#api-key) |
