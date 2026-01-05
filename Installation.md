@@ -16,25 +16,19 @@ If you are familiar with Git and Node.js, you can be up and running in minutes.
 
 ### **Step 1: Install Prerequisites**
 
-1. **Install Git:** Ensure you have a version of Git installed appropriate for your operating system.  
+1. **Install Git:** Ensure you have a version of Git installed appropriate for your operating system. For example: 
    * **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)  
-   * **Verify Installation:** Open the **Command Prompt (CMD)** and type:
+   * **Verify the installation:** for example:
 
 ```
 git --version
 ```
  
-   * This should display the installed Git version. If it fails, try reinstalling Git.  
 2. **Install Node.js:** Download and install the latest version, which includes npm (Node Package Manager).  
    * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
 
-### **Step 2: Clone & Configure**
-
-Open your Command Prompt (CMD) application and follow these steps:
-
-1. **Navigate to an Empty Folder:** Use the cd (change directory) command to enter the folder where you want to store the project.  
-   * *Tip: Use dir to view contents, and cd .. to move up one folder.*  
-2. **Clone the Repository:**
+### **Step 2: Clone the Repository**
+Use git to clone the repository:
 
 ```
 git clone https://github.com/jeffreywallphd/OpenFinAL.git
@@ -43,40 +37,15 @@ Open your Command Prompt (CMD) application and follow these steps:
 3. **Navigate to the Project Folder:**
 
 ```
-cd OpenFinAL
+cd OpenFinAL/open-fin-al
 ```
-
-4. **Create Configuration File:** Create a config folder and a default.json file inside it.  
-   * **Folder Location:** /OpenFinAL/config/  
-   * **File Name:** default.json  
-5. **Add Configuration Content:** Open default.json in any text editor and paste the following content to select your default data providers:
-
-```
-{
-   "StockGateway": "AlphaVantageStockGateway",
-   "NewsGateway": "AlphaVantageNewsGateway",
-   "ReportGateway": "SecAPIGateway",
-   "RatioGateway": "AlphaVantageRatioGateway"
-}
-```
-
-6. 
 
 ### **Step 3: Install Dependencies (Development)**
 
-Run the following commands in your Command Prompt, inside the OpenFinAL folder:
-
-1. **Install Project Dependencies:**
+1. **Within the Project Folder, run**
 
 ```
 npm install
-```
-
-2. Install Development Dependencies:  
-   (These tools, nodemon and concurrently, allow the application to automatically restart and update when you make code changes.)
-
-```
-npm install nodemon concurrently --save-dev
 ```
 
 ### **Step 4: Start the Application**
@@ -89,16 +58,16 @@ npm start
 
 The application should open in an **Electron** window.
 
-### **Step 5: Configure Data Providers**
-
-1. Create a **user login** within the application.  
-2. Go to the **Settings** section.  
-3. Configure the environment by selecting your desired data APIs and entering any required API keys.
+### **Step 5: Configure The Software**
+To configure the software, you will need to:
+* Create a **user login** within the application.  
+* Go to the **Settings** section and enter data providers. If not configured, it should take you to the Settings page automatically.  
 
 | Data Provider | Key Type | Link to Get Key |
 | :---- | :---- | :---- |
 | **AlphaVantage** | Free (or premium via academic access) | [https://www.alphavantage.co/support/\#api-key](https://www.alphavantage.co/support/#api-key) |
 | **Financial Modeling Prep (FMP)** | Free | [https://site.financialmodelingprep.com/](https://site.financialmodelingprep.com/) |
+| **OpenAI** | Free (or paid) | [https://openai.com/api/](https://openai.com/api/) |
 
 ---
 
