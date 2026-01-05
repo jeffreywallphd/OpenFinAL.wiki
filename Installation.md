@@ -38,7 +38,7 @@ Use git or your favorite IDE to clone the repository. For example:
 git clone https://github.com/jeffreywallphd/OpenFinAL.git
 ```
 
-4. **Navigate to the Project Folder:**
+You can now Navigate to the Project Folder:
 
 ```
 cd OpenFinAL/open-fin-al
