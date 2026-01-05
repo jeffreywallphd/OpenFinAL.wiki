@@ -18,7 +18,8 @@ If you are familiar with Git and Node.js, you can be up and running in minutes.
 ### **Step 1: Install Prerequisites**
 
 1. **Install Git:** Ensure you have a version of Git installed appropriate for your operating system. For example: 
-   * **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)  
+   * **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)
+   * **Mac and Linux:** Mac and Linux often come preinstalled with git, which is accessed through the terminal
    * **Verify the installation:** for example:
 
 ```
@@ -28,22 +29,24 @@ If you are familiar with Git and Node.js, you can be up and running in minutes.
 2. **Install Node.js:** Download and install the latest version, which includes npm (Node Package Manager).  
    * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
 
+3. **Prepare your IDE:** If you wish, prepare your favorite IDE (e.g., VSCode) with plugins for nodeJS and Electron (not required). Most good IDE's won't require custom configuration.
+
 ### **Step 2: Clone the Repository**
-Use git to clone the repository:
+Use git or your favorite IDE to clone the repository. For example:
 
 ```
 git clone https://github.com/jeffreywallphd/OpenFinAL.git
 ```
 
-3. **Navigate to the Project Folder:**
+4. **Navigate to the Project Folder:**
 
 ```
 cd OpenFinAL/open-fin-al
 ```
 
-### **Step 3: Install Dependencies (Development)**
+### **Step 3: Install nodeJS Dependencies**
 
-1. **Within the Project Folder, run**
+1. **Within the Project Folder (i.e., OpenFinAL/open-fin-al/), run**
 
 ```
 npm install
@@ -51,7 +54,7 @@ Use git to clone the repository:
 
 ### **Step 4: Start the Application**
 
-Run the following command to launch the software:
+Within the Project Folder (i.e., OpenFinAL/open-fin-al/), run the following command to launch the software:
 
 ```
 npm start
@@ -62,7 +65,7 @@ The application should open in an **Electron** window.
 ### **Step 5: Configure The Software**
 To configure the software, you will need to:
 * Create a **user login** within the application.  
-* Go to the **Settings** section and enter data providers. If not configured, it should take you to the Settings page automatically.  
+* Go to the **Settings** section of the application and enter data provider informatino. If not configured, it should take you to the Settings page automatically.  
 
 | Data Provider | Key Type | Link to Get Key |
 | :---- | :---- | :---- |
@@ -84,8 +87,9 @@ You will need three main pieces of software: **Git**, **Node.js**, and an **IDE*
 
 **What it is:** A system that tracks changes to files and allows you to copy and contribute code to this GitHub project.
 
-* **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)  
-* **Verify Installation:** After installation, open the **Command Prompt (CMD)** and type git \--version.
+* **Windows Installer Link:** [https://git-scm.com/downloads/win](https://git-scm.com/downloads/win)
+* **Mac/Linux: Mac and Linux often come pre-installed with git, which can be accessed through the Terminal**  
+* **Verify Installation:** After installation, open **GitBash** or **command line (CMD)** on Windows or the Terminal on Mac/Linux and type git \--version.
 
 #### **2\. Integrated Development Environment (IDE)**
 
