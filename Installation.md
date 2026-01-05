@@ -6,6 +6,7 @@ This guide is for anyone who wants to start using and contributing to the **Open
 
 * [🚀 **Quick Install Instructions**](#quick-install-instructions)
 * [📚 **Detailed Install Instructions**](#detailed-install-instructions)
+* [🏍 **Install the Sidecar Software Supports**](#sidecar-install-instructions)
 * [🛠️ **Developer Note: Testing the Software**](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation#%EF%B8%8Fdeveloper-note-testing-the-software) 
 
 ---
@@ -174,6 +175,11 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 | **Financial Modeling Prep (FMP)** | Free | [https://site.financialmodelingprep.com/](https://site.financialmodelingprep.com/) |
 
 ---
+
+## **🏍Sidecar Install Instructions**
+This is not currently a required step, but will be in later updates. Although following these instructions will not break the application, these steps are currently unnecessary. 
+
+The software uses a sidecar pattern to load and use non-nodeJS requirements into the software. The name comes from the motorcycle sidecar that rides alongside a motorcycle. At the moment, the software comes bundled with a version of the graph database neo4j and a specific version of java to support neo4j. 
 
 ## **🛠️Developer-note-testing-the-software**
 
