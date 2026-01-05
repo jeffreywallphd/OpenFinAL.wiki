@@ -159,6 +159,7 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
 | **Financial Modeling Prep (FMP)** | Free | [https://site.financialmodelingprep.com/](https://site.financialmodelingprep.com/) |
 | **OpenAI** | Free (or paid) | [https://openai.com/api/](https://openai.com/api/) |
 
+6. **Use the Software:** Once you create a user and set up the data providers, you should be able to see and use the different features of the software.
 ---
 
 ## **🏍Sidecar Install Instructions**
