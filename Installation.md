@@ -29,7 +29,7 @@ If you are familiar with Git and Node.js, you can be up and running in minutes.
 2. **Install Node.js:** Download and install the latest version, which includes npm (Node Package Manager).  
    * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
 
-3. **Prepare your IDE:** If you wish, prepare your favorite IDE (e.g., VSCode) with plugins for nodeJS and Electron (not required). Most good IDE's won't require custom configuration.
+3. **Install/Prepare your Favorite IDE:** If you wish, prepare your favorite IDE (e.g., VSCode) with plugins for nodeJS and Electron (not required). Most good IDE's won't require custom configuration.
 
 ### **Step 2: Clone the Repository**
 Use git or your favorite IDE to clone the repository. For example:
