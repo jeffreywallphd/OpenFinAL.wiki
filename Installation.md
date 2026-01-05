@@ -52,6 +52,14 @@ You can now Navigate to the Project Folder:
 npm install
 ```
 
+### **Step 3.1: Install the Sidecar Software (optional)**
+The software does not currently use the graph database Neo4j, but it will in a future version. Neo4j will be bundled with the software using the sidecar pattern. If you are unfamiliar with the sidecar pattern, please see the **Install the Sidecar Software Supports**](#sidecar-install-instructions) section of this page. The sidecar currently supports Windows systems, but not Mac/Linux. If you are familiar with the sidecar pattern and downloading binaries, do the following:
+1. Download the 2025 Windows Community Neo4j binaries at: https://neo4j.com/deployment-center/?gdb-selfmanaged&community
+2. Download the JDK 25 compressed archive version of Java at: https://www.oracle.com/java/technologies/downloads/#jdk25-windows
+3. Unzip the binaries. 
+4. Move the contents of the binaries (i.e., the bin folder and all other folders and files) into OpenFinAL/open-fin-al/resources/neo4j-win and OpenFinAL/open-fin-al/resources/java-win
+5. With the binaries in place, you can move to the next step and start the application.
+
 ### **Step 4: Start the Application**
 
 Within the Project Folder (i.e., OpenFinAL/open-fin-al/), run the following command to launch the software:
@@ -134,6 +142,9 @@ The repository URL you need is: https://github.com/jeffreywallphd/OpenFinAL.git
    * *If you are using CMD:* Use cd followed by the full path (e.g., cd C:\\Users\\YourName\\Documents\\OpenFinAL).  
      1. You can obtain your file path by locating the file and right clicking and selecting “Copy as path”  
    * *If you used VS Code to clone:* Use **File \> Open Folder** in VS Code to open the OpenFinAL folder directly. The terminal should automatically be in the correct location.  
+
+### **Part B2 (optional): Install the Sidecar Software**
+The current version of the software does not require a Neo4j database, but a future version will. You can follow the instructions in the **Install the Sidecar Software Supports**](#sidecar-install-instructions) section of this document to install Neo4j. However, it is not currently required for OpenFinAL to work correctly. 
 
 ### **Part C: Install NodeJS Dependencies and Run the Software**
 
