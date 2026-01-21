@@ -11,6 +11,9 @@ This document describes the purpose of the initiative, stakeholders and users, k
 
 ## **Purpose**
 
+### **North Star Statement**
+We seek to democratize access to high-quality financial knowledge.
+
 ### **Vision Statement**
 We envision a collaborative, open-source platform that empowers students and retail investors to build lasting financial literacy and analytical confidence. Developed by students across business and computing disciplines, it combines academic insight and technology to make complex financial concepts accessible and practical to users with varying levels of financial knowledge. Through sustainable growth and continuous innovation, our scalable platform will bridge the gap between theory and real-world investing.
 
