@@ -110,6 +110,7 @@ You will need three main software tools to start contributing to OpenFinAL: **Gi
 
 **What it is:** The runtime environment that allows this JavaScript application to run. Installing it also gives you **npm** (Node Package Manager), which is used to download required code libraries and start the software.
 
+* **The current build of OpenFinAL relies on version 22 LTS of Node.js Please ensure that you select this version upon installation.**
 * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
 
 ### **Part B: Set Up the Project Environment**
