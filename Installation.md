@@ -29,7 +29,7 @@ If you are familiar with Git and Node.js, you can be up and running in minutes.
 2. **Install Node.js:** Download and install the latest version, which includes npm (Node Package Manager).  
    * **Link:** [https://nodejs.org/en/download](https://nodejs.org/en/download)
 
-3. **Install/Prepare your Favorite IDE:** If you wish, prepare your favorite IDE (e.g., VSCode) with plugins for nodeJS and Electron (not required). Most good IDE's won't require custom configuration.
+3. **Install and Prepare VSCode:** Install VSCode from the [official Microsoft distribution service](https://code.visualstudio.com/) or through [Ninite](https://ninite.com/). You may also optionally install plugins with plugins for nodeJS and Electron (not required). Most other IDEs (i.e. Webstorm) will also function without requiring custom configuration.
 
 ### **Step 2: Clone the Repository**
 Use git or your favorite IDE to clone the repository. For example:
@@ -214,3 +214,22 @@ Although the "npm run clean" command clears important files and dependencies for
 2. Perform a **fresh git clone** of the repository.
 3. Switch to your branch (e.g., git checkout [your_branch_name]).  
 4. Run **npm install** and **npm start** as normal.  
+
+## **Logged Issues and Solutions**
+
+#### git not recognized as command, VSCode terminal output
+1. Ensure that you have Git properly installed.
+2. Completely shut down and re-launch VSCode
+
+#### npm not recognized as cmdlet
+Run this command in PowerShell to give your Windows user account the ability to run scripts.
+```
+Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+```
+
+#### npm install, npm packages not recognized (notably sql-lite), VSCode terminal output
+The npm packages utilized by OpenFinAL depends on version 22 LTS of Node.js. Previous installation instructions did not specify versioning.
+1. Completely uninstall Node.js to ensure a clean install.
+2. Navigate to the [Node.js installation website](https://nodejs.org/en/download).
+3. Click the version number box. It will open a drop-down. Select version 22 LTS and install.
+4. Attempt to re-run *npm install*.
