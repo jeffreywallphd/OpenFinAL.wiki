@@ -10,12 +10,13 @@ This guide is for anyone who wants to start using and contributing to the **Open
 * [🛠️ **Developer Note: Testing the Software**](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation#%EF%B8%8Fdeveloper-note-testing-the-software) 
 
 ---
+## Installation Walkthrough Videos
 
-### Install Video
+### OpenFinAL Install Video
 [Installation Video](https://www.youtube.com/watch?v=xX1QtMej2xs&pp=0gcJCZQKAYcqIYzv)
 
-### SideCar Installation (Optional)
-[]()
+### SideCar Installation Video (Optional)
+
 
 ---
 
