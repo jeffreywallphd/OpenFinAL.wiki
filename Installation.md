@@ -11,6 +11,14 @@ This guide is for anyone who wants to start using and contributing to the **Open
 
 ---
 
+### Install Video
+[Installation Video](https://www.youtube.com/watch?v=xX1QtMej2xs&pp=0gcJCZQKAYcqIYzv)
+
+### SideCar Installation (Optional)
+[]()
+
+---
+
 ## **🚀Quick-install-instructions**
 
 If you are familiar with Git and Node.js, you can be up and running in minutes.
