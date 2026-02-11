@@ -1,5 +1,5 @@
 **Open FinAL**  
-**Last Updated:** 12/06/2025  
+**Last Updated:** 02/11/2026  
 
 ---
 
@@ -68,12 +68,16 @@ Acquire strategic funding to build, launch, and promote the platform for wide ad
 ## **Key Features and Product Overview**
 
 ### **Intelligent Guidance**
+As a user…
+_* “As a user I want to be able to provide feedback about the product easily.” ([Epic: Integrate User Feedback Mechanisms](https://github.com/users/jeffreywallphd/projects/9/views/1?pane=issue&itemId=143212927&issue=jeffreywallphd%7COpenFinAL%7C445))_
 
 #### **AI-Assisted Chat Bot**
 Provides adaptive learning support by answering financial questions in real time, helping users make confident, informed decisions at any experience level.
 
 #### **Adaptive User Experience**
 A user-friendly interface that supports novices while offering deeper tools for advanced users, enabling ongoing growth in financial knowledge.
+* Toggle-able dashboards and information displays
+* Variety of financial information to accommodate different experience levels and portfolio needs
 
 ---
 
@@ -88,6 +92,8 @@ Uses surveys and guided questions to determine a user's risk preferences and inv
 ---
 
 ### **Education & Learning**
+As a user…
+_* I want to see help hints so I can refresh my memory on topics I haven't looked at in a while. ([Epic: Integrate Help Hint Capabilities](https://github.com/users/jeffreywallphd/projects/9/views/1?pane=issue&itemId=140387995&issue=jeffreywallphd%7COpenFinAL%7C411))_
 
 #### **Financial Literacy Hub**
 Centralized educational content including definitions, examples, formulas, and concept walkthroughs for all skill levels.
@@ -98,9 +104,22 @@ A safe environment to create mock portfolios and analyze performance across hist
 ---
 
 ### **Accessibility & Platform**
+As a user…
+_* I want a toolkit to help me and my team reach out to organizations and individuals for ecosystem/product financial support._
 
-#### **Universal Device Compatibility**
+#### Universal Device Compatibility
 Ensures a consistent, accessible experience across devices and for users with diverse abilities.
+* Responsiveness between differing screen sizes
+* Choice of themes
+
+#### Consistent Accessibility for Diverse Pool of User Ability
+Provides congruent information and charting correspondence in ways accommodating to different user abilities in compliance with ADA guidelines.
+* Alternative text, transcripts, captions
+* Voice-to-Action natural language processing
+
+#### Outreach Tool Provision and Tracking
+The distribution of tool tracking of engagement rates for page clickthrough, external outreach initiatives, and brand toolkit.
+
 
 ---
 
