@@ -13,7 +13,7 @@ This guide is for anyone who wants to start using and contributing to the **Open
 ## Installation Walkthrough Videos
 
 ### OpenFinAL Install Video
-[Installation Video](https://www.youtube.com/watch?v=xX1QtMej2xs&pp=0gcJCZQKAYcqIYzv)
+[Installation Video Windows](https://www.youtube.com/watch?v=xX1QtMej2xs&pp=0gcJCZQKAYcqIYzv)
 
 ### SideCar Installation Video (Optional)
 
