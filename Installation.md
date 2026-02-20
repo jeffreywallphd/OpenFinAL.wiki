@@ -66,7 +66,7 @@ The software does not currently use the graph database Neo4j, but it will in a f
 1. Download the 2025 Windows Community Neo4j binaries at: https://neo4j.com/deployment-center/?gdb-selfmanaged&community
 2. Download the JDK 25 compressed archive version of Java at: https://www.oracle.com/java/technologies/downloads/#jdk25-windows
 3. Unzip the binaries. 
-4. Move the contents of the binaries (i.e., the bin folder and all other folders and files) into OpenFinAL/open-fin-al/resources/neo4j-win and OpenFinAL/open-fin-al/resources/java-win
+4. Move the contents of the binaries (i.e., the bin folder and all other folders and files) into OpenFinAL/open-fin-al/resources/neo4j-win and OpenFinAL/open-fin-al/resources/jre-win
 5. With the binaries in place, you can move to the next step and start the application.
 
 ### **Step 4: Start the Application**
@@ -195,13 +195,13 @@ To prepare the Windows sidecar in your development environment, you will need to
 3. Unzip the download files.
 4. Create the following folders in the OpenFinAL application within the OpenFinAL/open-fin-al/resources/ folder:
    * neo4j-win
-   * java-win
+   * jre-win
    * When finished you should see these two folders inside of OpenFinAL/open-fin-al/resources/ 
    * If the resources folder doesn't exist, just create that first
-4. Once the neo4j-win and java-win folders exist, do the following for both Neo4j and Java: 
+4. Once the neo4j-win and jre-win folders exist, do the following for both Neo4j and Java: 
    * Navigate the unzipped folder structure until you enter the folder that contains the bin/ folder and a series of other folders and files.
    * Copy the contents of the folder (i.e., the bin folder and all of the other folders and files)
-   * Paste the files into the respective OpenFinAL/open-fin-al/resources/ folder (i.e., the neo4j copied files into neo4j-win folder; and the java copied files into the java-win folder.)
+   * Paste the files into the respective OpenFinAL/open-fin-al/resources/ folder (i.e., the neo4j copied files into neo4j-win folder; and the java copied files into the jre-win folder.)
 5. If you copied all of the files to the specified file locations, the sidecar should function properly when you start the application. 
 
 ## **🛠️Developer-note-testing-the-software**
