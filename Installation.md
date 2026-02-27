@@ -175,8 +175,10 @@ The current version of the software does not require a Neo4j database, but a fut
    1. Click on Settings in the menu sidebar. If not configured, it should take you to the Settings page automatically. 
    2. Select the data providers you want and enter API keys.
 
-[Watch The Sidecar Installation Video Instead](#sidecar-installation-video-optional)
-[ API CONFIGURATION SCREEN HERE ]
+[Watch The Sidecar Installation Video Instead](https://github.com/jeffreywallphd/OpenFinAL/wiki/Installation#sidecar-installation-video-optional)
+
+<!-- NTS: ADD A CONFIGURATION SCREENSHOT HERE -->
+<!-- NTS:  -->
 
 | Data Provider | Key Type | Link to Get Key |
 | :---- | :---- | :---- |
